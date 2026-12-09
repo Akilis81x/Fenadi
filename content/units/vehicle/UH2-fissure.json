@@ -75,16 +75,16 @@
      "name": "nucleo",
       "x": 0,
       "y": 0,
-     "reload": 120,
+     "reload": 180,
       "rotate": true,
-      "rotateSpeed": 1.1,
+      "rotateSpeed": 10,
       "alternate": false,
       "mirror": false,
       "top": false,
       "shootY": 0,
       "shoot": {
         "shootCone": 360,
-        "firstShotDelay": 150
+        "firstShotDelay": 90
       },
       "shake": 10,
       "chargeSound": "chargeCorvus",
@@ -94,7 +94,7 @@
         "type": "BasicBulletType",
         "status": "fenadis-agony",
         "statusDuration": 900,
-        "splashDamage": 3300,
+        "splashDamage": 1300,
         "splashDamageRadius": 280,
         "height": 1.1,
         "width": 1.1,
