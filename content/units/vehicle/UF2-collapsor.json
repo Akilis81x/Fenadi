@@ -6,7 +6,7 @@
   "hitSize": 23,
   "health": 3100,
   "armor": 30,
-  "range": 70,
+  "range": 90,
   "research": "UE2-sturdy",
   "squareShape": false,
   "treadPullOffset": 8,
@@ -41,11 +41,11 @@
         "speed": 0,
         "splashDamageRadius": 135,
         "instantDisappear": true,
-        "splashDamage": 920,
+        "splashDamage": 970,
         "killShooter": true,
         "hittable": true,
         "collidesAir": true,
-        "damage": 160
+        "damage": 260
       }
     }  
   ]
