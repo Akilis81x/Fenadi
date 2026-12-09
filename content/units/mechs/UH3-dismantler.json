@@ -52,6 +52,8 @@
       "bullet": {
         "type": "LaserBulletType",
         "damage": 240,
+        "status": "fenadis-ignition",
+        "statusDuration": 780,
         "length": 360,
         "width": 26,
         "collidesAir": true,
