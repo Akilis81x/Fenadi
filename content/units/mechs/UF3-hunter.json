@@ -65,7 +65,7 @@
         "type": "LaserBulletType",
         "hitShake": 4,
         "length": 220,
-        "damage": 145,
+        "damage": 185,
         "lifetime": 25,
         "largeHit": true,
         "status": "fenadis-ignition",
