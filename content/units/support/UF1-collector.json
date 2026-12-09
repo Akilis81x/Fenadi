@@ -67,7 +67,7 @@
       "shootY": 6,
       "reload": 130,
       "rotate": true,
-      "noAttack": true,
+      "noAttack": false,
       "mirror": true,
       "shoot": {
         "shots": 24,
