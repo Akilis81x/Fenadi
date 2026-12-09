@@ -2,7 +2,7 @@
   "type": "mech",
   "name": "Manager",
   "databaseTag": "fenadi-support-unit",
-  "speed": 1.3,
+  "speed": 0.4,
   "flying": false,
   "health": 11840,
   "armor": 18,
