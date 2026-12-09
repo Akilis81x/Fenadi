@@ -32,14 +32,13 @@
       "shoot": {
         "shots": 12
       },
-      "mirror": true,
       "shootCone": 90,
       "rotate": false,
       "shootSound": "shootFlame",
       "bullet": {
         "type": "BasicBulletType",
         "speed": 6,
-        "damage": 45,
+        "damage": 25,
         "despawnEffect": "none",
         "lifetime": 28,
         "height": 0.5,
