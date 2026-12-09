@@ -48,7 +48,7 @@
       },
       "bullet": {
       "type": "BasicBulletType",
-      "damage": 20,
+      "damage": 28,
       "splashDamageRadius": 15,
       "splashDamage": 15,
       "speed": 14,
@@ -77,7 +77,7 @@
         "trailInterval": 3,
         "trailParam": 4,
         "speed": 0.7,
-        "damage": 594,
+        "damage": 634,
         "pierce": true,
         "pierceBuilding": true,
         "pierceCap": 5,
