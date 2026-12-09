@@ -18,7 +18,7 @@ consumes: {
 }
 coolantMultiplier: 4
 rotateSpeed: 2
-reload: 60
+reload: 260
 recoil: 8
 shootSound: beamMeltdown
 shoot: {
