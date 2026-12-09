@@ -94,7 +94,7 @@
         "shake": 17,
         "damageInterval": 7,
         "heatColor": "f9350f",
-        "lifetime": 380,
+        "lifetime": 480,
         "fadeTime": 440,
         "hittable": true,
         "absorbable": true,
