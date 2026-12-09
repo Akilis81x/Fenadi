@@ -31,34 +31,38 @@
       "y": -2,
       "x": 5.5,
       "top": true,
+      "reload": 240,
+      "rotate": false,
+      "shake": 1,
+      "shootCone": 180,
       "alternate": true,
       "shootY": 24,
       "shootX": 23,
-      "reload": 110,
-      "mirror": true,
-      "predictTarget": false,
+      "shootSound": "spark"
+      "ignoreRotation": true,
       "shootSound": "shootLancer",
       "chargeSound": "chargeLancer",
-      "soundPitchMin": 1.1,
-      "recoil": 6,
-      "shake": 4,
-      "continuous": true,
+      "shoot": {
+        "type": "ShootSpread",
+        "shots": 12,
+        "spread": 2,
+        "shotDelay": 3,
+        "firstShotDelay": 60
+      },
       "bullet": {
         "type": "LaserBulletType",
-        "width": 60,
-        "damage": 1790,
-        "status": "fenadis-ignition",
-        "statusDuration": 780,
-        "sideLength": 20,
-        "sideWidth": 14,
-        "sideAngle": 20,
-        "length": 410,
-        "lifetime": 40,
+        "damage": 240,
+        "length": 360,
+        "width": 26,
+        "collidesAir": true,
+        "collidesGround": true,
+        "hitSound": "spark",
+        "hitEffect": "instHit",
         "largeHit": false,
         "lightColor": "5d3467",
         "lightningColor": "844892",
         "colors": ["844892", "5d3467", "bd6bd0"]
       }
-    },
-]
-}
+    }
+  ],
+      }
