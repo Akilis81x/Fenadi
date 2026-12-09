@@ -76,7 +76,7 @@
       "bullet": {
         "type": "MissileBulletType",
         "speed": 3.7,
-        "damage": 48,
+        "damage": 28,
         "width": 8,
         "height": 8,
         "shrinkY": 0,
