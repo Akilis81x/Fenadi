@@ -46,7 +46,7 @@
         "lifetime": 23,
         "hitSize": 7,
         "speed": 8,
-        "damage": 96,
+        "damage": 106,
         "shootEffect": "shootTitan",
         "smokeEffect": "shootSmokeTitan",
         "pierceCap": 1,
