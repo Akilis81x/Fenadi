@@ -2,7 +2,7 @@
   "type": "tank",
   "name": "Lure",
   "databaseTag": "fenadi-vehicle-unit",
-  "speed": 3.5,
+  "speed": 3.88,
   "hitSize": 13,
   "health": 300,
   "armor": 20,
