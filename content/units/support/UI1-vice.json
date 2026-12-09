@@ -2,7 +2,7 @@
   "type": "mech",
   "name": "Vice",
   "databaseTag": "fenadi-support-unit",
-  "speed": 1.11,
+  "speed": 0.28,
   "flying": false,
   "health": 34840,
   "armor": 25,
@@ -83,7 +83,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "sprite": "large-orb",
-        "damage": 20,
+        "damage": 44,
         "healAmount": 50
         "height": 4,
         "width": 2,
@@ -95,7 +95,7 @@
         "shrinkX": 8,
         "shrinkY": 6,
         "lightning": 7,
-        "lightningDamage": 80,
+        "lightningDamage": 20,
         "lightningLength": 4,
         "lightningCone": 40,
         "lightningLengthRand": 6,
