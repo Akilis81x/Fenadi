@@ -58,8 +58,8 @@
   "shootSound": "laser",
   "consumes": {
     "power": 45,
-    "items": [
-      "i10-optical-fiber/20"
+    "liquids": [
+      "l02-soro/0.8"
     ]
   },
   "shootType": {
