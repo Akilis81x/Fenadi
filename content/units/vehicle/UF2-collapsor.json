@@ -3,7 +3,7 @@
   "name": "Collapsor",
   "databaseTag": "fenadi-vehicle-unit",
   "speed": 1.8,
-  "hitSize": 23,
+  "hitSize": 18,
   "health": 3100,
   "armor": 30,
   "range": 90,
