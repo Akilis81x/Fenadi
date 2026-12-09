@@ -33,7 +33,7 @@
       "bullet": {
         "type": "basicBulletType",
         "sprite": "circle",
-        "damage": 30,
+        "damage": 40,
         "buildingDamageMultiplier": 1.8,
         "pierceBuilding": false,
         "pierce": false,
