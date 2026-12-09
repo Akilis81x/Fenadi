@@ -15,7 +15,7 @@ shoot: {
 shootSound: shootFlame
 ammoTypes: {
   i08-igneous-crystalia: {
-    damage: 58
+    damage: 50
     speed: 6
     pierce: true
     pierceBuilding: true
@@ -45,7 +45,7 @@ ammoTypes: {
     reflectable: false
   }
   i14-otucium: {
-    damage: 74
+    damage: 110
     speed: 6
     pierce: true
     pierceBuilding: true
@@ -75,7 +75,7 @@ ammoTypes: {
     reflectable: true
   }
   i15-processor-f08: {
-    damage: 182
+    damage: 152
     speed: 6
     pierce: true
     pierceBuilding: true
