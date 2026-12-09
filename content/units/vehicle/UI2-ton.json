@@ -87,7 +87,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "sprite": "shell",
-        "damage": 70,
+        "damage": 85,
         "height": 14,
         "width": 12,
         "speed": 8,
@@ -98,7 +98,7 @@
         "shrinkX": 4,
         "shrinkY": 2,
         "lightning": 7,
-        "lightningDamage": 20,
+        "lightningDamage": 40,
         "lightningLength": 4,
         "lightningCone": 40,
         "lightningLengthRand": 6,
