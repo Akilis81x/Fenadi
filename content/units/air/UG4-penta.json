@@ -2,7 +2,7 @@
   "type": "flying",
   "name": "Penta",
   "databaseTag": "fenadi-aircraft-unit",
-  "speed": 0.3,
+  "speed": 0.28,
   "accel": 5,
   "drag": 0.4,
   "rotateSpeed": 0.3,
@@ -50,7 +50,7 @@
       "bullet": {
         "type": "MissileBulletType",
         "speed": 2.7,
-        "damage": 96,
+        "damage": 56,
         "width": 8,
         "height": 8,
         "shrinkY": 0,
@@ -84,7 +84,7 @@
       "bullet": {
         "type": "MissileBulletType",
         "speed": 2.7,
-        "damage": 96,
+        "damage": 56,
         "width": 8,
         "height": 8,
         "shrinkY": 0,
