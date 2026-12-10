@@ -8,7 +8,7 @@
   "range": 300,
   "rotateSpeed": 2,
   "conductivePower": true,
-  "itemCapacity": 40,
+  "liquidCapacity": 100,
   "shootSound": "shootParallax",
   "shootY": 0,
   "drawer": {
