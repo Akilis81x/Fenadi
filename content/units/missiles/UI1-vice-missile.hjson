@@ -16,7 +16,7 @@
       "shake": 10,
       "bullet": {
         "type": "ExplosionBulletType",
-        "splashDamage": 700,
+        "splashDamage": 400,
         "splashDamageRadius": 180,
         "hitColor": "f3e979",
         "healAmount": 58
