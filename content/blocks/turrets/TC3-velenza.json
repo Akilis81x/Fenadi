@@ -298,7 +298,7 @@
         "hittable": false,
         "buildingDamageMultiplier": 0.01,
         "lightning": 5,
-        "lightningDamage": 2000,
+        "lightningDamage": 800,
         "lightningLength": 5,
         "lightningLengthRand": 17,
         "lightningColor": "3a2742",
