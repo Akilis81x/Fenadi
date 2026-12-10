@@ -37,8 +37,8 @@
   "reload": 50,
   "shootType": {
     "type": "LightningBulletType",
-    "lightningLength": 40,
-    "damage": 180,
+    "lightningLength": 32,
+    "damage": 50,
     "lightningColor": "468e4c",
     "hitEffect": {
       "type": "WaveEffect",
@@ -47,8 +47,8 @@
     }
 },
 "requirements": [
-  "i01-basic-mass/880"
-  "i02-tinium/390"
+  "i01-basic-mass/880",
+  "i02-tinium/390",
   "i03-elastic-fiber/65"
   ],
 "category": "turret",
