@@ -66,7 +66,7 @@
         "speed": 2.2,
         "lifetime": 375,
         "scaleLife": true,
-        "damage": 860,
+        "damage": 460,
         "spin": 1.6,
         "pierce": true,
         "pierceBuilding": true,
@@ -85,7 +85,7 @@
           "height": 38,
           "speed": 1,
           "lifetime": 60,
-          "damage": 235,
+          "damage": 135,
         "status": "fenadis-cyber-strike",
         "statusDuration": 800000,
           "fragBullets": 9,
@@ -130,18 +130,18 @@
         "x": 30,
         "y": -25,
         "mirror": true,
-        "reload": 420,
+        "reload": 490,
         "shootSound": "shootMeltdown",
         "rotate": true,
         "rotateSpeed": 0.8,
         "continuous": true,
         "bullet": {
           "type": "ContinuousLaserBulletType",
-          "length": 700,
+          "length": 550,
           "width": 8,
           "lifetime": 190,
           "fadeTime": 90,
-          "damage": 555
+          "damage": 35
         }
 }
 ]
