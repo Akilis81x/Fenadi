@@ -214,7 +214,7 @@
       "pierceBuilding": true,
       "pierce": true,
       "shake": 4,
-      "reload": 175,
+      "reload": 75,
   "bullet": {
   "type": "RailBulletType",
   "damage": 4350,
