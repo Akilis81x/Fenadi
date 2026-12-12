@@ -4,10 +4,10 @@ size: 3
 category: units
 research: UA6-mechanoid-module
 requirements: [
-  i02-tinium/310
-  i03-elastic-fiber/250
-  i05-crystalia/180
-  i06-lizandri/240
+  i02-tinium/710
+  i03-elastic-fiber/750
+  i05-crystalia/680
+  i06-lizandri/740
 ]
 consumes: {
   power: 1.5
