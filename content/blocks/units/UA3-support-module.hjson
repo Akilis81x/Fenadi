@@ -4,9 +4,9 @@ size: 3
 category: units
 research: UA0-basic-assembly-barracks
 requirements: [
-  i02-tinium/120
-  i03-elastic-fiber/170
-  i05-crystalia/80
+  i02-tinium/520
+  i03-elastic-fiber/570
+  i05-crystalia/380
 ]
 consumes: {
   power: 1
