@@ -36,8 +36,8 @@
       "unit": "UH2-fissure",
       "requirements": [
         "fenadi-CA22-construction-algorithm-fissure/1",
-        "fenadi-WB5-large-corrupt-wall/20",
         "fenadi-WB3-large-igneous-wall/14",
+        "fenadi-WB5-large-corrupt-wall/20",
         "fenadi-WC1-large-complex-wall/20",
       ],
       "time": 22600
@@ -47,7 +47,7 @@
       "requirements": [
         "fenadi-CA23-construction-algorithm-dismantler/1",
         "fenadi-WA5-large-lizandri-wall/14",
-        "fenadi-WB5-large-corrupt-wall/10",
+        "fenadi-WB3-large-igneous-wall/16",
         "fenadi-WC1-large-complex-wall/12",
       ],
       "time": 16000
