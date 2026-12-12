@@ -2,7 +2,7 @@
   "type": "flying",
   "name": "Tentra",
   "databaseTag": "fenadi-aircraft-unit",
-  "speed": 0.3,
+  "speed": 0.45,
   "accel": 2,
   "drag": 0.4,
   "rotateSpeed": 0.6,
