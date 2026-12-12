@@ -16,7 +16,7 @@ consumes: {
     liquid: l07-radiant-liquid
   }
 }
-coolantMultiplier: 4
+coolantMultiplier: 2
 rotateSpeed: 2
 reload: 260
 recoil: 8
