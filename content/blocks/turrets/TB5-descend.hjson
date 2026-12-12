@@ -126,7 +126,7 @@ ammoTypes: {
     fragSpread: 0
     fragOnHit: true
     fragOnAbsorb: false
-    fragBullets: 12
+    fragBullets: 4
     fragLifeMin: 1
     fragLifeMax: 1
     fragVelocityMin: 0
@@ -135,7 +135,7 @@ ammoTypes: {
       type: ExplosionBulletType
       killShooter: false
       splashDamageRadius: 84
-      splashDamage: 49
+      splashDamage: 8
       despawnSound: explosion
       despawnHit: true
       hitEffect: hitBulletColor
