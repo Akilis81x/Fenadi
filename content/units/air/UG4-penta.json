@@ -2,7 +2,7 @@
   "type": "flying",
   "name": "Penta",
   "databaseTag": "fenadi-aircraft-unit",
-  "speed": 0.28,
+  "speed": 0.42,
   "accel": 5,
   "drag": 0.4,
   "rotateSpeed": 0.3,
