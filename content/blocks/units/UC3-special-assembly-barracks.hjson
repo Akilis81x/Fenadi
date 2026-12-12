@@ -20,7 +20,7 @@
         "fenadi-WC1-large-complex-wall/10",
         "fenadi-WC3-large-otucium-wall/15",
       ],
-      "time": 10000
+      "time": 14000
     },
     {
       "unit": "UI1-vice",
@@ -30,7 +30,7 @@
         "fenadi-WC1-large-complex-wall/20",
         "fenadi-WC3-large-otucium-wall/8",
       ],
-      "time": 16000
+      "time": 18000
     },
     {
       "unit": "UI2-ton",
@@ -41,7 +41,7 @@
         "fenadi-WC1-large-complex-wall/25",
         "fenadi-WC3-large-otucium-wall/20",
       ],
-      "time": 20000
+      "time": 24000
    },
     {
       "unit": "UI3-claw",
@@ -52,7 +52,7 @@
         "fenadi-WC1-large-complex-wall/15",
         "fenadi-WC3-large-otucium-wall/8",
       ],
-      "time": 14000
+      "time": 16000
    },
     {
       "unit": "UI4-omnidrial",
@@ -63,7 +63,7 @@
         "fenadi-WC1-large-complex-wall/15",
         "fenadi-WC3-large-otucium-wall/15",
       ],
-      "time": 25000
+      "time": 27000
     }
   ],
   "research": "UC0-complex-assembly-barracks",
