@@ -1,6 +1,7 @@
 {
   "name": "Undoer",
   "size": 3,
+  "rotate": false,
   "shoot": {
     "type": "ShootSpread",
     "shots": 120,
