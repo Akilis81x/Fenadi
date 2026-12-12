@@ -3,7 +3,7 @@ type: RegenProjector
 name: Regenerative Dome
 category: effect
 range: 82
-effectChance: 0.004
+effectChance: 0.4
 healPercent: 0.83
 optionalMultiplier: 2
 optionalUseTime: 240
@@ -51,11 +51,11 @@ color: bf7228
 ]
   }
 requirements: [
-  i07-advanced-mass/300
-  i06-lizandri/500
-  i08-igneous-crystalia/500
-  i09-lagavo/225
-  i10-optical-fiber/50
+  i07-advanced-mass/1300
+  i06-lizandri/1500
+  i08-igneous-crystalia/1500
+  i09-lagavo/1225
+  i10-optical-fiber/150
   ]
 research: EA1-small-regenerator
 shownPlanets: [Fenadi]
