@@ -185,12 +185,12 @@
         "height": 20,
         "lifetime": 38,
         "speed": 7,
-        "damage": 15,
+        "damage": 35,
         "shootEffect": "shootBig",
         "lightning": 8,
         "lightningLength": 7,
         "lightningColor": "e17f7f",
-        "lightningDamage": 5
+        "lightningDamage": 15,
         "frontColor": "e17f7f",
         "backColor": "961f1f"
       },
@@ -208,7 +208,7 @@
           {
             "type": "ParticleEffect",
             "region": "-barrel-2",
-            "lifetime": 40,
+            "lifetime": 20,
             "length": 0,
             "sizeFrom": 4,
             "sizeTo": 4,
@@ -217,7 +217,7 @@
           {
             "type": "ParticleEffect",
             "region": "-barrel-3",
-            "lifetime": 40,
+            "lifetime": 30,
             "length": 0,
             "sizeFrom": 4,
             "sizeTo": 4,
@@ -226,7 +226,7 @@
           {
             "type": "ParticleEffect",
             "region": "-barrel-4",
-            "lifetime": 40,
+            "lifetime": 50,
             "length": 0,
             "sizeFrom": 4,
             "sizeTo": 4,
