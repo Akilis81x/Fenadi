@@ -158,7 +158,7 @@ ammoTypes: {
   i14-otucium: {
     damage: 1150
     splashDamage: 920
-    splashDamageRadius: 330
+    splashDamageRadius: 380
     status: fenadis-cyber-strike
     statusDuration: 600
     rangeChange: +115
