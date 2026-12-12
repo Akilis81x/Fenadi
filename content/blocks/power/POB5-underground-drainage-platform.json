@@ -3,7 +3,7 @@
   "type": "ThermalGenerator",
   "attribute": "spores",
   "shownPlanets": ["Fenadi"]
-  "powerProduction": 4,
+  "powerProduction": 2.8,
   "size": 3,
   "generateEffect": {
     "type": "ParticleEffect",
