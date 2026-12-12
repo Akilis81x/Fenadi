@@ -3,7 +3,7 @@
   "name": "Heavy",
   "databaseTag": "fenadi-vehicle-unit",
   "hitSize": 32,
-  "speed": 0.7,
+  "speed": 0.4,
   "range": 160,
   "treadPullOffset": 4,
   "health": 14000,
