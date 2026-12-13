@@ -18,7 +18,7 @@
       },
       {
         "type": "DrawLiquidRegion",
-        "drawLiquid": "l04-explosive-liquid",
+        "drawLiquid": "l02-soro",
         "suffix": "-liquid"
      },
     ]
@@ -35,7 +35,7 @@
     },
     "liquid": 
       {
-        "liquid": "l04-explosive-liquid",
+        "liquid": "l02-soro",
         "amount": 0.4
       }  
   },
