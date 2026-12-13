@@ -212,6 +212,7 @@
       "rotate": true,
       "rotateSpeed": 0.5,
       "pierceBuilding": false,
+      "pierceCap": 4,
       "pierce": true,
       "shake": 4,
       "reload": 75,
