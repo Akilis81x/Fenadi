@@ -298,11 +298,11 @@
         "hittable": false,
         "buildingDamageMultiplier": 0.01,
         "lightning": 5,
-        "lightningDamage": 200,
+        "lightningDamage": 20,
         "lightningLength": 5,
         "lightningLengthRand": 17,
         "lightningColor": "3a2742",
-        "splashDamage": 550,
+        "splashDamage": 50,
         "splashDamageRadius": 80,
         "knockback": -70,
         "lightRadius": 70,
@@ -321,8 +321,6 @@
           "width": 210,
           "lightColor": "14051a",
           "hitEffect": "none",
-          "status": "none",
-          "statusDuration": 100,
   },
 }
 }
