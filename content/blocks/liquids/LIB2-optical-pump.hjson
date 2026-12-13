@@ -5,6 +5,7 @@ size: 3
 liquidCapacity: 600
 pumpAmount: 0.2
 hasPower: true
+conductivePower: true
 placeableLiquid: true
 requirements: [
     i05-crystalia/185
