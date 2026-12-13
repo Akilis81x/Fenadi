@@ -4,6 +4,7 @@ type: LaserTurret
 size: 3
 liquidCapacity: 200
 shootDuration: 280
+conductivePower: true
 research: TB1-optical
 health: 2150
 range: 320
