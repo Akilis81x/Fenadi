@@ -5,6 +5,7 @@ size: 3
 liquidCapacity: 2900
 hasPower: true
 pumpAmount: 0.8
+conductivePower: true
 placeableLiquid: true
 requirements: [
    i13-complex-mass/300
