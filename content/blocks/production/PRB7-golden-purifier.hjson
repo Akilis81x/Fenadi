@@ -1,13 +1,10 @@
 {
   "type": "GenericCrafter",
   "name": "Golden Purifier",
-  "outputItem": {
-    "item": "i12-gold",
-    "amount": 4
-{
-"item": "i09-lagavo",
-"amount": 2
-  },
+  "outputItems": [
+  "i12-gold/4",
+  "i09-lagavo/2"
+]
   "health": 340,
   "itemCapacity": 20,
   "drawer": {
