@@ -45,7 +45,8 @@
       "requirements": [
         "fenadi-CA13-construction-algorithm-hunter/1",
         "fenadi-WA3-large-tinium-wall/10",
-        "fenadi-WA5-large-lizandri-wall/4"
+        "fenadi-WA5-large-lizandri-wall/4",
+        "fenadi-WB2-igneous-wall/12"
       ],
       "time": 5100
    },
