@@ -8,7 +8,7 @@ canOverdrive: true
 reload: 220
 placeablePlayer: true
 squareSprite: false
-radius: 25
+radius: 20
 sides: 90
 consumes: {
 power: 13
