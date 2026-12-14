@@ -39,7 +39,7 @@
   "hasPower": true,
   "hasLiquids": true,
   "liquidCapacity": 900,
-  "powerProduction": 800,
+  "powerProduction": 1400,
   "consumes": {
     "liquids": [
       "l02-soro/1.2",
