@@ -42,6 +42,10 @@
     "amount": 20,
 }
 {
+      "item": "i10-optical-fiber",
+      "amount": 15,
+}
+{
      "item": "i14-otucium",
      "amount": 10
   }
