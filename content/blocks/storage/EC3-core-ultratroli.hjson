@@ -12,7 +12,7 @@ squareSprite: false
 powerProduction: 3.75
 armor: 70
 unitType: alpha
-health: 13200
+health: 33200
 itemCapacity: 21400
 unitCapModifier: 65
 category: effect
