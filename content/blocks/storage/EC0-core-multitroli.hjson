@@ -11,7 +11,7 @@ squareSprite: false
 powerProduction: 1.75
 armor: 40
 unitType: UF5-excited
-health: 8200
+health: 11200
 itemCapacity: 9200
 unitCapModifier: 46
 category: effect
