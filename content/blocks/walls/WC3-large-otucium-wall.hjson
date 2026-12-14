@@ -30,8 +30,8 @@
   "reload": 60,
   "shootType": {
     "instantDisappear": true,
-    "damage": 240,
-    "splashDamage": 140,
+    "damage": 270,
+    "splashDamage": 170,
     "splashDamageRadius": 90,
     "status": "fenadis-cyber-strike",
     "statusDuration": 500
@@ -40,6 +40,10 @@
   {
     "item": "i09-lagavo",
     "amount": 80,
+}
+{
+      "item": "i10-optical-fiber",
+      "amount": 60,
 }
 {
      "item": "i14-otucium",
