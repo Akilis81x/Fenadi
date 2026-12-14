@@ -3,6 +3,7 @@
   "type": "Wall",
   "health": 500,
   "armor": 4,
+  "hasPower": true,
   "conductivePower": true,
   "lightningChance": 0.60,
   "lightningDamage": 40,
