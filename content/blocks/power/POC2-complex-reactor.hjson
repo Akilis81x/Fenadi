@@ -53,13 +53,13 @@
   },
   "squareSprite": false,
   "requirements": [
-    "i13-complex-mass/580",
+    "i13-complex-mass/1580",
     "i02-tinium/1800",
     "i05-crystalia/2340",
     "i06-lizandri/2040",
     "i10-optical-fiber/660",
-    "i14-otucium/80",
-    "i16-complex-fiber/60"
+    "i14-otucium/280",
+    "i16-complex-fiber/160"
   ],
   "itemDuration": 2220,
   "craftEffect": {
