@@ -30,14 +30,18 @@
   "reload": 60,
   "shootType": {
     "instantDisappear": true,
-    "damage": 50,
-    "splashDamage": 1,
+    "damage": 35,
+    "splashDamage": 20,
     "splashDamageRadius": 140,
     "status": "fenadis-corruption",
     "statusDuration": 340
     },
 "requirements": [
   {
+      "item": "i03-elastic-fiber",
+      "amount": 20,
+}
+{
     "item": "i05-crystalia",
     "amount": 40,
 }
