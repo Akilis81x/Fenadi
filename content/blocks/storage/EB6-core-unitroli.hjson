@@ -2,7 +2,7 @@
   "type": "CoreBlock",
   "name": "Core: Unitroli",
   "size": 5,
-  "health": 6800,
+  "health": 8800,
   "armor": 35,
   "thrusterLength": 2,
   "incinerateNonBuildable": true,
