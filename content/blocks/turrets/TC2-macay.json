@@ -3,6 +3,7 @@
   "name": "Macay",
   "targetAir": true,
   "category": "turret",
+  "health": 8860,
   "moveWhileCharging": false,
   "maxAmmo": 60,
   "ammoPerShot": 20,
