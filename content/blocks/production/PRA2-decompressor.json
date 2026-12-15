@@ -54,19 +54,19 @@
   "results": [
     {
       "item": "i01-basic-mass",
-      "amount": 80
+      "amount": 40
     },
     {
       "item": "i02-tinium",
-      "amount": 80
+      "amount": 40
     },
     {
       "item": "i03-elastic-fiber",
-      "amount": 80
+      "amount": 50
     },
     {
       "item": "i05-crystalia",
-      "amount": 80
+      "amount": 50
     }
   ],
   "category": "crafting",
