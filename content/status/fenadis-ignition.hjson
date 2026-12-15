@@ -1,6 +1,7 @@
 name: Ignition
 show: true
 permanent: false
+speedMultiplier: 3.5,
 affinities: [fenadis-suffocation]
 opposites: [fenadis-corrosive]
 damage: 4
