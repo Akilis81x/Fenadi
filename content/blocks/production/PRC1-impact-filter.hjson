@@ -71,23 +71,23 @@
   "results": [
     {
       "item": "i07-advanced-mass",
-      "amount": 140
+      "amount": 20
     },
     {
       "item": "i06-lizandri",
-      "amount": 130
+      "amount": 30
     },
     {
       "item": "i08-igneous-crystalia",
-      "amount": 90
+      "amount": 60
     },
     {
       "item": "i09-lagavo",
-      "amount": 110
+      "amount": 30
     },
     {
       "item": "i10-optical-fiber",
-      "amount": 80
+      "amount": 60
     }
   ],
   "category": "crafting",
