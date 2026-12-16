@@ -4,7 +4,7 @@
   "variants": 0,
   "statusDuration": 60,
   "isLiquid": "true",
-  "albedo": 0.5,
+  "albedo": 0.9,
   "status": "muddy",
   "cacheLayer": "arkycite",
   "liquidDrop": "l01-yavama"
