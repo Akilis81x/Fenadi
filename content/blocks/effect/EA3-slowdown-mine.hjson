@@ -2,9 +2,9 @@ type: ShockMine
   name: Slowdown Mine
   hasShadow: false
   health: 30
-  damage: 130
-  tileDamage: 22
-  length: 24
+  damage: 20
+  tileDamage: 12
+  length: 14
   tendrils: 6
   category: effect
   bullet: {
