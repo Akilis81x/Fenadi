@@ -7,6 +7,7 @@
   "speed": 0.9,
   "hitSize": 14,
   "researchCostMultiplier": 1,
+  "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 2720,
   "armor": 6,
   "research": "UD0-advocate",
