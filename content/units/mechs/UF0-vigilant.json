@@ -7,10 +7,11 @@
   "speed": 0.7,
   "hitSize": 22,
   "researchCostMultiplier": 1,
+  "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 5760,
   "armor": 9,
   "research": "UE0-sentinel",
-"abilities": [
+  "abilities": [
   {
     "type": "ArmorPlateAbility",
     "healthMultiplier": 0.7
