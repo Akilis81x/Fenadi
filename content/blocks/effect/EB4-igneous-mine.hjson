@@ -2,14 +2,14 @@ type: ShockMine
   name: Igneous Mine
   hasShadow: false
   health: 40
-  damage: 250
+  damage: 90
   tileDamage: 22
   length: 24
   tendrils: 6
   category: effect
   bullet: {
     type: ExplosionBulletType
-    splashDamage: 395
+    splashDamage: 115
     splashDamageRadius: 24
     killShooter: true
     status: fenadis-ignition
