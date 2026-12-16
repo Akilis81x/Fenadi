@@ -7,6 +7,7 @@
   "speed": 0.6,
   "hitSize": 22,
   "researchCostMultiplier": 1,
+  "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 9760,
   "armor": 15,
   "legMoveSpace": 0.4,
