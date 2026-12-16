@@ -6,6 +6,7 @@
   "accel": 2,
   "drag": 0.4,
   "rotateSpeed": 0.6,
+  "immunities": ["fenadis-ignition", "fenadis-agony", "fenadis-suffocation"],
   "flying": true,
   "lowAltitude": true,
   "faceTarget": true,
