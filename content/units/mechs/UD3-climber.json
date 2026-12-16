@@ -9,6 +9,7 @@
   "health": 230,
   "legCount": 4,
   "legLength": 7,
+  "immunities": ["fenadis-ignition", "fenadis-corruption", "fenadis-corrosive", "fenadis-suffocation"],
   "legForwardScl": 0.9,
   "legMoveSpace": 0.7,
   "legBaseOffset": 1,
