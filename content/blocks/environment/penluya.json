@@ -6,7 +6,7 @@
   "isLiquid": "true",
   "albedo": 0.5,
   "status": "slow",
-  "cacheLayer": "arkycite",
+  "cacheLayer": "water",
   "liquidDrop": "l06-waste-liquid"
   "liquidMultiplier": 0.5
 }
