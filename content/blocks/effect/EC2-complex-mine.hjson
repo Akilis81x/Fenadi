@@ -2,14 +2,14 @@ type: ShockMine
   name: Complex Mine
   hasShadow: false
   health: 160
-  damage: 5170
+  damage: 1170
   tileDamage: 42
   length: 24
   tendrils: 6
   category: effect
   bullet: {
     type: ExplosionBulletType
-    splashDamage: 2275
+    splashDamage: 1275
     splashDamageRadius: 54
     killShooter: true
     status: fenadis-cyber-strike
