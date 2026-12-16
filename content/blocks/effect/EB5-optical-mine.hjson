@@ -2,8 +2,8 @@ type: ShockMine
   name: Optical Mine
   hasShadow: false
   health: 60
-  damage: 530
-  tileDamage: 42
+  damage: 230
+  tileDamage: 22
   length: 24
   tendrils: 6
   category: effect
