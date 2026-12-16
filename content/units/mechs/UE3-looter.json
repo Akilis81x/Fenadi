@@ -6,7 +6,8 @@
   "drag": 1,
   "hitSize": 19,
   "rotateSpeed": 3,
-  "health": 1430,
+  "health": 1430,{
+ "immunities": ["fenadis-ignition", "fenadis-corruption", "fenadis-corrosive", "fenadis-suffocation"],
   "targetFlags": ["drill"],
   "legCount": 4,
   "legLength": 9,
