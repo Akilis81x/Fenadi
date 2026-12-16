@@ -6,6 +6,7 @@
   "drag": 0.4,
   "hitSize": 32,
   "rotateSpeed": 1.5,
+  "immunities": ["fenadis-ignition", "fenadis-corruption", "fenadis-corrosive", "fenadis-suffocation"],
   "health": 4430,
   "legCount": 6,
   "legLength": 18,
