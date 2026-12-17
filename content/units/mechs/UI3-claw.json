@@ -15,8 +15,8 @@
   "legExtension": 1.3,
   "legBaseOffset": 4,
   "stepShake": 0.8,
-  "legLengthScl": 1.4,
-  "rippleScale": 3,
+  "legLengthScl": 1,
+  "rippleScale": 2,
   "legSpeed": 1.7,
   "legSplashDamage": 530,
   "legSplashRange": 90,
@@ -38,7 +38,7 @@
 "inaccuracy": 8,
 "velocityRnd": 0.2,
 "shootY": 21,
-"shootX": -28.5,
+"shootX": -29.5,
 "shoot": {
 "shots": 8
 },
@@ -81,7 +81,7 @@
       "shake": 1,
       "shootCone": 180,
       "shootY": 36,
-      "shootX": 42,
+      "shootX": 46,
       "ignoreRotation": true,
       "shootSound": "shootLancer",
       "chargeSound": "chargeLancer",
