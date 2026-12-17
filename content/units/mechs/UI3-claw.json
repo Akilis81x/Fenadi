@@ -27,7 +27,7 @@
   "groundLayer": 98,
   "weapons": [
 {
-"name": "UH3-dismantler-weapon1",
+"name": "UI3-claw-weapon1",
 "top": true,
 "mirror": false,
 "y": -3,
@@ -70,7 +70,7 @@
 }
 },
 {
-  "name": "UH3-dismantler-weapon2",
+  "name": "UI3-claw-weapon2",
       "top": true,
       "y": -7,
       "x": 12.5,
