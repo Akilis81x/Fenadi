@@ -40,7 +40,7 @@
 "shootY": 18,
 "shootX": -18.5,
 "shoot": {
-"shots": 4
+"shots": 8
 },
 "reload": 160,
 "recoil": 4,
