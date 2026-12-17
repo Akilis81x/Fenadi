@@ -37,8 +37,8 @@
 "rotate": false,
 "inaccuracy": 8,
 "velocityRnd": 0.2,
-"shootY": 22,
-"shootX": -25.5,
+"shootY": 21,
+"shootX": -28.5,
 "shoot": {
 "shots": 8
 },
@@ -80,8 +80,8 @@
       "rotate": false,
       "shake": 1,
       "shootCone": 180,
-      "shootY": 34,
-      "shootX": 38,
+      "shootY": 36,
+      "shootX": 42,
       "ignoreRotation": true,
       "shootSound": "shootLancer",
       "chargeSound": "chargeLancer",
