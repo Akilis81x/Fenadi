@@ -4,7 +4,7 @@
   "databaseTag": "fenadi-mechanoid-unit",
   "speed": 0.7,
   "drag": 0.4,
-  "hitSize": 56,
+  "hitSize": 46,
   "rotateSpeed": 0.6,
   "immunities": ["fenadis-ignition", "fenadis-corruption", "fenadis-corrosive", "fenadis-suffocation"],
   "health": 23430,
