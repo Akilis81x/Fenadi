@@ -88,8 +88,8 @@
       "chargeSound": "chargeLancer",
       "shoot": {
         "type": "ShootSpread",
-        "shots": 18,
-        "spread": 6,
+        "shots": 22,
+        "spread": 2,
         "shotDelay": 3,
         "firstShotDelay": 60
       },
