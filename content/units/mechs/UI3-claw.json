@@ -1,6 +1,6 @@
 {
   "type": "legs",
-  "name": "Dismantler",
+  "name": "Claw",
   "databaseTag": "fenadi-mechanoid-unit",
   "speed": 0.5,
   "drag": 3,
@@ -31,7 +31,7 @@
 "top": true,
 "mirror": false,
 "y": -3,
-"x": -8.5,
+"x": -14.5,
 "heatColor": "f9350f",
 "cooldownTime": 80,
 "rotate": false,
@@ -72,8 +72,8 @@
 {
   "name": "UH3-dismantler-weapon2",
       "top": true,
-      "y": -3,
-      "x": 8.5,
+      "y": -7,
+      "x": 12.5,
       "top": true,
       "reload": 340,
       "mirror": false,
