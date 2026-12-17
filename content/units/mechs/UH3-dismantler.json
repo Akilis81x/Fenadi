@@ -27,16 +27,59 @@
   "groundLayer": 75,
   "weapons": [
 {
+"name": "UH3-dismantler-weapon1",
+"top": true,
+"mirror": false,
+"y": -3,
+"x": -5.5,
+"heatColor": "f9350f",
+"cooldownTime": 80,
+"rotate": false,
+"inaccuracy": 8,
+"velocityRnd": 0.2,
+"shootY": 18,
+"shootX": -18.5,
+"shoot": {
+"shots": 4
+},
+"reload": 60,
+"recoil": 4,
+"shake": 1.8,
+"ejectEffect": "casing2",
+"shootSound": "shootTitan",
+"bullet": { 
+"type": "ArtilleryBulletType",
+"hitEffect": "massiveExplosion",
+"lifetime": 90,
+"splashDamage": 237,
+"splashDamageRadius": 60,	
+"speed": 4.5,
+"status": "fenadis-suffocation",
+"statusDuration": 630,
+"width": 19,
+"height": 19,
+"shootEffect": {
+"type": "MultiEffect",
+"effects": ["shootBig2", "shootBigSmoke"]
+},
+"trailLength": 10,
+"trailWidth": 3.5,
+"trailColor": "844892",
+"backColor": "5d3467",
+"frontColor": "bd6bd0"
+}
+},
+{
   "name": "UH3-dismantler-weapon2",
       "top": true,
-      "y": -2,
+      "y": -3,
       "x": 5.5,
       "top": true,
       "reload": 240,
+      "mirror": false,
       "rotate": false,
       "shake": 1,
       "shootCone": 180,
-      "alternate": true,
       "shootY": 24,
       "shootX": 23,
       "shootSound": "spark"
@@ -52,7 +95,7 @@
       },
       "bullet": {
         "type": "LaserBulletType",
-        "damage": 240,
+        "damage": 440,
         "status": "fenadis-ignition",
         "statusDuration": 780,
         "length": 360,
