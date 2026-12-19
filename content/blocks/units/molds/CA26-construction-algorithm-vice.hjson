@@ -3,6 +3,7 @@ name: Construction Algorithm Vice
 size: 4
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
 i06-lizandri/500
 i09-lagavo/200
