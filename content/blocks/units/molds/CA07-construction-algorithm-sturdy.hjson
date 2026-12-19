@@ -3,6 +3,7 @@ name: Construction Algorithm Sturdy
 size: 2
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i02-tinium/270
   i03-elastic-fiber/80
