@@ -3,6 +3,7 @@ name: Construction Algorithm Potenial
 size: 4
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
 i06-lizandri/210
 i08-igneous-crystalia/700
