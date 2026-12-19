@@ -3,6 +3,7 @@ name: Construction Algorithm Guardian
 size: 4
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
 i06-lizandri/700
 i09-lagavo/700
