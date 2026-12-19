@@ -3,6 +3,7 @@ name: Construction Algorithm Manager
 size: 4
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
 i06-lizandri/260
 i08-igneous-crystalia/400
