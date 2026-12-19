@@ -3,6 +3,7 @@ name: Construction Algorithm Dismantler
 size: 4
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
 i06-lizandri/270
 i08-igneous-crystalia/700
