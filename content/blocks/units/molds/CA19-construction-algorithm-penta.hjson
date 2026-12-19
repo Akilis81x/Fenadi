@@ -3,6 +3,7 @@ name: Construction Algorithm Penta
 size: 3
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i03-elastic-fiber/430
   i05-crystalia/300
