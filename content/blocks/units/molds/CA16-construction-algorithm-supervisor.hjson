@@ -3,6 +3,7 @@ name: Construction Algorithm Supervisor
 size: 3
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i03-elastic-fiber/400
   i06-lizandri/130
