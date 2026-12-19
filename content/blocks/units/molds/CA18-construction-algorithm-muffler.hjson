@@ -3,6 +3,7 @@ name: Construction Algorithm Muffler
 size: 3
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i03-elastic-fiber/480
   i06-lizandri/240
