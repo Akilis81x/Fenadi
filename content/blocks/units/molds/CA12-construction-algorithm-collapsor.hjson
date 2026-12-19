@@ -3,6 +3,7 @@ name: Construction Algorithm Collapsor
 size: 3
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i03-elastic-fiber/80
   i06-lizandri/300
