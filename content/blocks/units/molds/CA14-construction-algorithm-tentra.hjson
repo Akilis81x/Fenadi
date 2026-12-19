@@ -3,6 +3,7 @@ name: Construction Algorithm Tentra
 size: 3
 customShadow: true
 placeablePlayer: false
+category: units
 requirements: [
   i03-elastic-fiber/280
   i06-lizandri/335
