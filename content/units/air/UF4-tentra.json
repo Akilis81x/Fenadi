@@ -12,6 +12,7 @@
   "faceTarget": true,
   "crashDamageMultiplier": 7,
   "research": "UE4-multi",
+  "fallSpeed": 0.08,
   "health": 14700,
   "armor": 16,
   "engines": [
