@@ -18,6 +18,7 @@
   "rotateSpeed": 20,
   "range": 280,
   "category": "turret",
+  "researchCostMultiplier": 0.5
   "research": "TB5-descend",
   "buildVisibility": "shown"
   "requirements": [
