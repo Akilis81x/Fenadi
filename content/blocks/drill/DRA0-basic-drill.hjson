@@ -54,7 +54,7 @@
 "liquidBoostIntensity": 1.5,
 "consumes": { 
 "liquid": {
- "liquid": "l01-yavama", 
+"liquid": "l01-yavama", 
 "amount": 0.1,
 "optional": true, 
 "booster": true,
@@ -65,6 +65,7 @@
 "i02-tinium/10"
 	],
 "category": "production",
+"researchCostMultiplier": 1,
   "research": {
   "parent": "EA0-core-town"
   "objectives": [
