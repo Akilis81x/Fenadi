@@ -11,6 +11,7 @@ requirements: [
   i02-tinium/1
 ]
 category: distribution
+researchCostMultiplier: 1
   research: {
   parent: EA0-core-town
   objectives: [
