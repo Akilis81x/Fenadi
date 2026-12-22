@@ -180,5 +180,6 @@
   "category": "turret",
   "type": "LiquidTurret",
   "health": 4520,
+  "researchCostMultiplier": 0.5
   "research": "TA4-undoer"
 }
