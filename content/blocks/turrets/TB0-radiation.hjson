@@ -21,6 +21,7 @@ shootY: 0
 maxAmmo: 30
 ammoPerShot: 8
 category: turret
+researchCostMultiplier: 0.5
 research: TA3-voltage
 requirements: [
   i07-advanced-mass/250
