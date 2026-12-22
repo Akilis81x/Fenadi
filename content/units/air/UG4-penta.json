@@ -12,6 +12,7 @@
   "faceTarget": true,
   "crashDamageMultiplier": 9,
   "research": "UF4-tentra",
+  "fallSpeed": 0.08,
   "health": 24700,
   "armor": 32,
   "engines": [
