@@ -56,7 +56,15 @@
       "time": 1950
     }
   ],
-  "research": "EA0-core-town",
+  "research": {
+  "parent": "EA0-core-town"
+  "objectives": [
+    {
+      "type": "SectorComplete",
+     "preset": "s02-abandoned-storage-area"
+    }
+  ]
+}
   "requirements": [
     "i01-basic-mass/780",
     "i02-tinium/520",
