@@ -107,5 +107,6 @@
     "i10-optical-fiber/90",
   ],
   "category": "turret",
+  "researchCostMultiplier": 0.5
   "research": "TA3-voltage"
 }
