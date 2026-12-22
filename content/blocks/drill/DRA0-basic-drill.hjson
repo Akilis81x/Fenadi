@@ -65,7 +65,7 @@
 "i02-tinium/10"
 	],
 "category": "production",
-"researchCostMultiplier": 1,
+"researchCostMultiplier": 0.5,
   "research": {
   "parent": "EA0-core-town"
   "objectives": [
