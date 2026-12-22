@@ -4,6 +4,7 @@
   "health": 320,
   "size": 2,
   "category": "turret",
+  "researchCostMultiplier": 1,
   "research": "EA0-core-town",
   "range": 136,
   "reload": 8,
