@@ -106,6 +106,7 @@ ammoTypes: {
   }
 }
 category: turret
+researchCostMultiplier: 0.5
 research: TB0-radiation
 requirements: [
   i07-advanced-mass/700
