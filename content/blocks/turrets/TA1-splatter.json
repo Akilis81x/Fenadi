@@ -4,6 +4,7 @@
   "health": 620,
   "size": 2,
   "category": "turret",
+  "researchCostMultiplier": 0.5,
   "research": "TA0-guard",
   "range": 196,
   "reload": 140,
