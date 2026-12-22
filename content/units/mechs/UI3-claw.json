@@ -23,8 +23,8 @@
   "hovering": true,
   "research": "UH3-dismantler",
   "armor": 52,
-  "shadowElevation": 0.9,
-  "groundLayer": 98,
+  "shadowElevation": 0.6,
+  "groundLayer": 60,
   "weapons": [
 {
 "name": "UI3-claw-weapon1",
