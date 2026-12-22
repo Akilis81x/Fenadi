@@ -36,12 +36,13 @@
   "updateEffect": "plasticburn",
   "craftEffect": "formsmoke",
   "category": "crafting",
+  "researchCostMultiplier": 0.5,
   "research": {
   "parent": "EA0-core-town"
   "objectives": [
     {
       "type": "OnSector"
-     "preset": "s02-abandoned-storage-area"
+     "preset": "s01-isolated-valley"
     }
   ]
 }
