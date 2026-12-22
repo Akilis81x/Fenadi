@@ -8,11 +8,12 @@
   "coreMerge": true,
   "category": "effect",
   "researchCostMultiplier": 0.5
-  "research": "EA0-core-town",
-    "objectives": [
+  "research": {
+  "parent": "EA0-core-town"
+  "objectives": [
     {
-      "type": "OnSector"
-     "preset": "s02-abandoned-storage-area"
+    "type": "OnSector",
+    "preset": "s02-abandoned-storage-area"
     }
   ]
 }
