@@ -3,7 +3,7 @@ type: ShockMine
   hasShadow: false
   health: 30
   damage: 20
-  tileDamage: 12
+  tileDamage: 8
   length: 14
   tendrils: 6
   category: effect
@@ -21,6 +21,14 @@ type: ShockMine
   ]
 researchCostMultiplier: 0.5
 category: effect
-research: EA0-core-town
+  research: {
+  parent: EA0-core-town
+  objectives: [
+    {
+      type: OnSector
+     preset: s02-abandoned-storage-area
+    }
+  ]
+}
 buildCostMultiplier: 1.15
 shownPlanets: [Fenadi]
