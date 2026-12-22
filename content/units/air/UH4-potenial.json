@@ -18,10 +18,10 @@
   "fallSpeed": 0.0008,
   "crashDamageMultiplier": 3,
   "faceTarget": true,
-  "shadowElevation": 6,
+  "shadowElevation": 8,
+  "groundLayer": 100,
   "aimDst": 50,
   "immunities": ["fenadis-ignition", "fenadis-agony", "fenadis-suffocation"],
-  "groundLayer": 1215,
   "createWreck": true,
   "targetFlags": ["drill"],
 ///arribax32y-5,4x33y-16,19
