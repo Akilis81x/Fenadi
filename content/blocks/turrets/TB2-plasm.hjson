@@ -5,6 +5,7 @@ size: 3
 liquidCapacity: 200
 shootDuration: 280
 conductivePower: true
+researchCostMultiplier: 0.5
 research: TB1-optical
 health: 2150
 range: 320
