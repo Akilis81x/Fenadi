@@ -52,6 +52,7 @@
   "i03-elastic-fiber/65"
   ],
 "category": "turret",
+"researchCostMultiplier": 0.5 
 "research": {
  "parent": "TA2-fragmenter",
   },
