@@ -16,6 +16,7 @@
   "shake": 3,
   "shootSound": "shootConquer",
   "category": "turret",
+  "researchCostMultiplier": 0.5
   "research": "TA1-splatter",
   "recoil": 25,
   "requirements": [
