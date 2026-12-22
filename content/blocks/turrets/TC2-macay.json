@@ -17,6 +17,7 @@
   ],
   "research": "TB4-butcher",
   "recoil": 7,
+  "researchCostMultiplier": 0.5
   "accurateDelay": false,
   "reload": 570,
   "size": 5,
