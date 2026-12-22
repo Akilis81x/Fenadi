@@ -49,7 +49,7 @@ drawer: {
 }
 shootEffect: shootBig
 smokeEffect: shootBigSmoke
-category: turrets
+category: turret
 researchCostMultiplier: 0.5
 research: TA2-fragmenter
 requirements: [
