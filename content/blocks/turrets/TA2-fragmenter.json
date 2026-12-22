@@ -17,6 +17,7 @@
   "rotateSpeed": 10,
   "range": 220,
   "category": "turret",
+  "researchCostMultiplier": 0.5
   "research": "TA0-guard",
   "buildVisibility": "shown"
   "requirements": [
