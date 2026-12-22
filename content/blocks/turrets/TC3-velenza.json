@@ -20,7 +20,8 @@
     "i17-processor-p41/600"
   ],
   "category": "turret",
-  "research": "TB2-plasm"
+  "research": "TB2-plasm",
+  "researchCostMultiplier": 0.5
   "consumes": {
     "power": 260
     "coolant": {
