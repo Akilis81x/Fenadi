@@ -39,6 +39,13 @@ drawer: {
 } 
 researchCostMultiplier: 0.5
 category: effect
-research: EA0-core-town
-buildCostMultiplier: 1.15
+  research: {
+  parent: EA0-core-town
+  objectives: [
+    {
+      type: OnSector
+     preset: s02-abandoned-storage-area
+    }
+  ]
+}
 shownPlanets: [Fenadi]
