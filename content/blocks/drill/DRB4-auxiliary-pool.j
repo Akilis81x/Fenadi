@@ -52,7 +52,7 @@
     "itemCapacity": 90,
     "craftTime": 60,
     "updateEffect": "pulverize",
-    "category": "crafting",
+    "category": "production",
     "research": "PRB7-golden-purifier",
     "requirements": [
       "i07-advanced-mass/820",
