@@ -52,7 +52,7 @@
     "itemCapacity": 150,
     "craftTime": 60,
     "updateEffect": "pulverize",
-    "category": "crafting",
+    "category": "production",
     "research": "DRB4-auxiliary-pool",
     "requirements": [
       "i13-complex-mass/1820",
