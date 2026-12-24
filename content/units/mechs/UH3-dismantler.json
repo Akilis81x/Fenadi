@@ -23,8 +23,8 @@
   "hovering": true,
   "research": "UG3-muffler",
   "armor": 32,
-  "shadowElevation": 0.9,
-  "groundLayer": 75,
+  "shadowElevation": 0.6,
+  "groundLayer": 35,
   "weapons": [
 {
 "name": "UH3-dismantler-weapon1",
