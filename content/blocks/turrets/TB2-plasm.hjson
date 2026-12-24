@@ -30,7 +30,7 @@ shoot: {
 }
 shootType: {
   type: ContinuousLaserBulletType
-  damage: 175
+  damage: 215
   lifetime: 20
   fadeTime: 9
   length: 320
