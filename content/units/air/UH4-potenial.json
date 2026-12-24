@@ -95,7 +95,7 @@
         "damageInterval": 7,
         "heatColor": "f9350f",
         "lifetime": 480,
-        "fadeTime": 440,
+        "fadeTime": 40,
         "hittable": true,
         "absorbable": true,
         "laserAbsorb": true,
