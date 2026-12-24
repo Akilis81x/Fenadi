@@ -10,7 +10,7 @@
   ],
   "category": "production",
   "research": "DRB0-advanced-drill",
-  "researchCostMultiplier": 1.2,
+  "researchCostMultiplier": 0.5,
   "craftTime": 5,
   "hasLiquids": true,
   "hasPower": true,
@@ -21,7 +21,7 @@
     "power": 8.0,
     "liquid": {
       "liquid": "l01-yavama",
-      "amount": 1.5
+      "amount": 0.85
     }
    },
   "drawer": {
