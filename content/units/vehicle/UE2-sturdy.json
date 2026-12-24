@@ -9,6 +9,7 @@
   "health": 4300,
   "armor": 25,
   "crushDamage": 1.5,
+  "immunities": ["fenadis-cyber-strike", "fenadis-friction", "fenadis-agony"],
 ///ancho-alto  
   "treadRects": [
   {
