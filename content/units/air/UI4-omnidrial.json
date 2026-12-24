@@ -18,7 +18,7 @@
   "fallSpeed": 0.008,
   "crashDamageMultiplier": 6,
   "faceTarget": true,
-  "shadowElevation": 9,
+  "shadowElevation": 1.6,
   "aimDst": 50,
   "immunities": ["fenadis-ignition", "fenadis-agony", "fenadis-suffocation"],
   "groundLayer": 1515,
