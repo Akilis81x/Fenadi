@@ -67,7 +67,7 @@
     "type": "PointLaserBulletType",
    //"sprite": "",
     "status": "shocked",
-    "damage": 195,
+    "damage": 225,
     "drawSize": 1500,
     "beamEffect": {
       "type": "multiEffect",
@@ -97,7 +97,6 @@
         }
       ]
     },
-    "splashDamage": 70,
     "color": "46648e"
   },
   "requirements": [
