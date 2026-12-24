@@ -23,7 +23,7 @@
   "hovering": true,
   "research": "UH3-dismantler",
   "armor": 52,
-  "shadowElevation": 0.6,
+  "shadowElevation": 0.8,
   "groundLayer": 60,
   "weapons": [
 {
