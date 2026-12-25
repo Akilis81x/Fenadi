@@ -1,0 +1,75 @@
+{
+  "type": "GenericCrafter",
+  "name": "Gold Smelting Forge",
+    "outputLiquid": {
+    "liquid": "l08-molten-gold",
+    "amount": 0.4
+},
+  "health": 1740,
+  "drawer": {
+    "type": "DrawMulti",
+   "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-bottom"
+      },
+      {
+        "type": "DrawDefault",
+      }
+      ]
+  },
+  "itemCapacity": 30,
+  "liquidCapacity": 160,
+  "size": 3,
+  "craftTime": 80,
+  "hasPower": true,
+  "hasLiquids": true,
+  "hasItems": true,
+  "updateEffect": "plasticburn",
+  "craftEffect": "formsmoke",
+  "consumes": {
+    "power": 8.6,
+    "liquids": [
+      "l02-soro/0.7",
+      "l04-explosive-liquid/0.3"
+    ],
+    "items": {
+      "items": [
+        {
+          "item": "i12-gold",
+          "amount": 8
+        }
+      ]
+    }
+  },
+  "requirements": [
+
+    {
+      "item": "i07-advanced-mass",
+      "amount": 1300
+    },
+    {
+      "item": "i05-crystalia",
+      "amount": 1880
+    },
+    {
+      "item": "i06-lizandri",
+      "amount": 1150
+   },
+    {
+      "item": "i08-igneous-crystalia",
+      "amount": 880
+   },
+    {
+      "item": "i10-optical-fiber",
+      "amount": 480
+   },
+    {
+      "item": "i12-gold",
+      "amount": 2480
+    }
+  ],
+  "category": "crafting",
+  "research": "PRB7-golden-purifier",
+  "shownPlanets": ["Fenadi"]
+}
