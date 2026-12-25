@@ -2,3 +2,4 @@ name: Primal Coin
 research: io05-gold-emblem
 cost: 1
 color: b69100
+hiddenOnPlanets: [serpulo, erekir]
