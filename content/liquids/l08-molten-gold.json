@@ -1,0 +1,21 @@
+{
+  "type": "CellLiquid",
+  "moveThroughBlocks": false,
+  "incinerable": true,
+  "coolant": false,
+  "capPuddles": true,
+  "name": "Molten Gold",
+  "heatCapacity": 0.4,
+  "explosiveness": 0.0,
+  "temperature": 0.4,
+  "color": "857d3d",
+  "colorFrom": "857d3d",
+  "colorTo": "857d3d",
+  "blockReactive": false,
+  "maxSpread": 0.8,
+  "viscosity": 0.1,
+  "flammability": 0.1,
+  "research": {
+    "parent": "i12-gold",
+      }
+}
