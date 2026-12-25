@@ -2,3 +2,4 @@ name: Gold Sheets
 research: i12-gold
 cost: 0.4
 color: b69100
+hiddenOnPlanets: [serpulo, erekir]
