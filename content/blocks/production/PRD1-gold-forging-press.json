@@ -3,7 +3,7 @@
   "name": "Gold Forging Press",
    "outputItems": [
   "io04-gold-sheets/8",
-  "io05-gold-breastplate/8"
+  "io05-gold-emblem/8"
 ]
   "health": 1740,
   "drawer": {
