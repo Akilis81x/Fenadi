@@ -2,3 +2,4 @@ name: Gold Emblem
 research: io04-gold-sheets
 cost: 0.6
 color: b69100
+hiddenOnPlanets: [serpulo, erekir]
