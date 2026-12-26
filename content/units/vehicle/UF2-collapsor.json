@@ -2,7 +2,7 @@
   "type": "tank",
   "name": "Collapsor",
   "databaseTag": "fenadi-vehicle-unit",
-  "speed": 1.8,
+  "speed": 2.3,
   "hitSize": 18,
   "health": 3100,
   "armor": 30,
