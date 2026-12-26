@@ -1,7 +1,7 @@
 {
   "type": "Floor",
  "attributes": {
-    "spores": 0.04
+    "spores": 0.58
 }
 "emitLight": true,
 "lightRadius": 19,
