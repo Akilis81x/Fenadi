@@ -11,10 +11,10 @@ A new planet that brings with it exclusively *156 blocks, 23 sectors with a diff
 For the moment, nobody; I've had to take care of almost everything myself (I've lost my mind).
 
 # More detailed content
-Blocks: 156
-<br>`Turrets:` 14
-<br>`Items:` 20
-<br>`Liquids:` 7
+Blocks: 206
+<br>`Turrets:` 15
+<br>`Items:` 23
+<br>`Liquids:` 8
 <br>`Units:` 40
 <br>`Status Effects:` 9
 <br>`Maps:` 23
