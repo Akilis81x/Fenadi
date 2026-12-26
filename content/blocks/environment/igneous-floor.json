@@ -1,7 +1,7 @@
 {
   "type": "Floor",
  "attributes": {
-    "heat": 0.04
+    "heat": 0.78
 }
   "variants": 3,
 "emitLight": true,
