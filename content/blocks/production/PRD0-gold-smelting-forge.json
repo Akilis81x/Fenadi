@@ -3,7 +3,7 @@
   "name": "Gold Smelting Forge",
     "outputLiquid": {
     "liquid": "l08-molten-gold",
-    "amount": 0.4
+    "amount": 0.5
 },
   "health": 1740,
   "drawer": {
