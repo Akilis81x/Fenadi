@@ -6,7 +6,7 @@
     "consumes": {
         "power": 72,
         "items": [
-          "io06-primal-coin/50"
+          "io06-primal-coin/45"
         ]
     },
     "drawer": {
@@ -49,8 +49,8 @@
     "hasItems": true,
     "hasLiquids": true,
     "liquidCapacity": 420,
-    "itemCapacity": 80,
-    "craftTime": 360,
+    "itemCapacity": 90,
+    "craftTime": 490,
     "updateEffect": "pulverize",
     "category": "production",
     "research": "DRB4-auxiliary-pool",
