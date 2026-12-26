@@ -41,11 +41,11 @@
         "speed": 0,
         "splashDamageRadius": 135,
         "instantDisappear": true,
-        "splashDamage": 970,
+        "splashDamage": 570,
         "killShooter": true,
         "hittable": true,
         "collidesAir": true,
-        "damage": 260
+        "damage": 160
       }
     }  
   ]
