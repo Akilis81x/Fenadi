@@ -6,7 +6,7 @@
   "hasPower": true,
   "hasItems": true,
   "hasLiquids": false,
-  "craftTime": 399,
+  "craftTime": 480,
   "itemCapacity": 80,
   "consumes": {
   "power": 60,
