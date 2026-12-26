@@ -3,4 +3,7 @@
   "variants": 3,
   "wall": "tinium-wall",
   "albedo": 0.5,
+    "attributes": {
+    "heat": 0.68
+}
 }
