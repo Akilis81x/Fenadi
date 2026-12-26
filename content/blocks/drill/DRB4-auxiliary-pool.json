@@ -6,7 +6,7 @@
     "consumes": {
         "power": 52,
         "items": [
-          "i12-gold/25"
+          "io06-primal-coin/26"
         ]
     },
     "drawer": {
@@ -59,7 +59,7 @@
       "i02-tinium/920",
       "i05-crystalia/2240",
       "i06-lizandri/1160",
-      "i10-optical-fiber/560"
+      "i10-optical-fiber/560",
       "i12-gold/2900"
     ],
 }
