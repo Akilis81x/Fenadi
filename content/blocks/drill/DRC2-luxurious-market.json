@@ -6,15 +6,15 @@
   "hasPower": true,
   "hasItems": true,
   "hasLiquids": false,
-  "craftTime": 99,
-  "itemCapacity": 220,
+  "craftTime": 399,
+  "itemCapacity": 80,
   "consumes": {
   "power": 60,
     "items": {
       "items": [
         {
-          "item": "i12-gold",
-          "amount": 45
+          "item": "io06-primal-coin",
+          "amount": 40
 }
       ]
     }
