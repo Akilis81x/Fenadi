@@ -16,6 +16,15 @@
   "legBaseOffset": 1.4,
   "hovering": true,
   "armor": 6,
+    "research": {
+  "parent": "UD3-climber"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s07-chemical-synthesis-plant"
+    }
+  ]
+}
   "shadowElevation": 0.6,
   "targetAir": false,
   "groundLayer": 85,
@@ -57,5 +66,4 @@
 }
 }
   ],
-  "research": "UD3-climber"
 }
