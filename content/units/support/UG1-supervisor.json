@@ -25,7 +25,15 @@
   "controller": ["RepairAI", "DefenderAI"],
   "commands": ["move", "mine", "repair", "rebuild", "assist"],
   "mineItems": ["i01-basic-mass", "i02-tinium", "i05-crystalia", "i08-igneous-crystalia", "i09-lagavo"],
-  "research": "UF1-collector",
+  "research": {
+  "parent": "UF1-colecttor"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s12-fiberdela"
+    }
+  ]
+}
   "abilities": [
     {
       "type": "RepairFieldAbility", 
