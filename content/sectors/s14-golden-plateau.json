@@ -2,7 +2,7 @@
   "name": "Golden Plateau",
   "difficulty": 6,
   "planet": "Fenadi",
-  "sector": 58,
+  "sector": 44,
   "allowLaunchLoadout": true,
   "addStartingItems": true,
   "noLighting": false,
