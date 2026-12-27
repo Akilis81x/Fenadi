@@ -26,7 +26,7 @@
   "commands": ["move", "mine", "repair", "rebuild", "assist"],
   "mineItems": ["i01-basic-mass", "i02-tinium", "i05-crystalia", "i08-igneous-crystalia", "i09-lagavo"],
   "research": {
-  "parent": "UF1-colecttor"
+  "parent": "UF1-collector"
   "objectives": [
     {
       "type": "SectorComplete"
