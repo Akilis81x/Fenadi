@@ -34,5 +34,13 @@ requirements: [
   i10-optical-fiber/60
 ]
 category: power
-research: POB3-corrosive-generator
+ research: {
+  parent: POB3-corrosive-generator
+  objectives: [
+    {
+      type: SectorComplete
+     preset: s13-yavama-drain
+    }
+  ]
+}
 shownPlanets: [Fenadi]
