@@ -10,7 +10,15 @@
   "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 2720,
   "armor": 6,
-  "research": "UD0-advocate",
+    "research": {
+  "parent": "UD0-advocate"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s05-corrupt-pit"
+    }
+  ]
+}
 "abilities": [
   {
     "type": "ArmorPlateAbility",
