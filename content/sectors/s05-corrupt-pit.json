@@ -1,7 +1,7 @@
 "name": "Corrupt Pit",
 "difficulty": 2,
 "planet": "Fenadi",
-"sector": 95,
+"sector": 38,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s04-crystallized-rift",
