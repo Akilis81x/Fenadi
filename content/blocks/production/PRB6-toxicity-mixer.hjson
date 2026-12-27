@@ -59,6 +59,14 @@
   ],
   "envRequired": 1,
   "category": "crafting",
-  "research": "PRA6-corrosive-concentrator",
+  "research": {
+  "parent": "PRB6-corrosive-concentrator"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s13-yavama-drain"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
 }
