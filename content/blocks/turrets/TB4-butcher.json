@@ -16,8 +16,16 @@
   "shake": 3,
   "shootSound": "shootConquer",
   "category": "turret",
-  "researchCostMultiplier": 0.5
-  "research": "TA1-splatter",
+  "researchCostMultiplier": 2
+  "research": {
+  "parent": "TA1-splatter"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s14-golden-plateau"
+    }
+  ]
+}
   "recoil": 25,
   "requirements": [
     "i07-advanced-mass/800",
