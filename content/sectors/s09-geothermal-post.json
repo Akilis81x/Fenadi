@@ -1,7 +1,7 @@
 "name": "Geothermal Post",
 "difficulty": 3,
 "planet": "Fenadi",
-"sector": 3,
+"sector": 6,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s08-basic-operations-center",
