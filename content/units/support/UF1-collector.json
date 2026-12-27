@@ -25,7 +25,15 @@
   "controller": ["MinerAI"],
   "commands": ["move", "mine", "repair", "rebuild", "assist"],
   "mineItems": ["i01-basic-mass", "i02-tinium", "i05-crystalia", "i08-igneous-crystalia"],
-  "research": "UE1-assistant",
+  "research": {
+  "parent": "UE1-assistant"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s08-basic-operations-center"
+    }
+  ]
+}
   "abilities": [
     {
       "type": "RepairFieldAbility", 
