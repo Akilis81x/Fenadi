@@ -9,6 +9,15 @@
   "health": 14000,
   "armor": 35,
   "crushDamage": 4.5,
+    "research": {
+  "parent": "UF4-collapsor"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s14-golden-plateau"
+    }
+  ]
+}
   "immunities": ["fenadis-cyber-strike", "fenadis-friction", "fenadis-agony"],
   "treadRects": [
   {
@@ -161,5 +170,4 @@
       }
       }
   ]
-  "research": "UF2-collapsor"
 }
