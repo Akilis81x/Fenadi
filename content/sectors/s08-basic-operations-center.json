@@ -1,7 +1,7 @@
 "name": "Basic Operations Center",
 "difficulty": 3,
 "planet": "Fenadi",
-"sector": 48,
+"sector": 64,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s07-chemical-synthesis-plant",
