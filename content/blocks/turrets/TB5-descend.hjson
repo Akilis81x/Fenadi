@@ -10,7 +10,7 @@ heatColor: cd8d4a
 coolantMultiplier: 6
 maxAmmo: 50
 ammoPerShot: 5
-researchCostMultiplier: 0.5
+researchCostMultiplier: 2
 coolant: {
   type: ConsumeCoolant
   allowLiquid: true
@@ -51,7 +51,15 @@ shootEffect: shootBig
 smokeEffect: shootBigSmoke
 category: turret
 researchCostMultiplier: 0.5
-research: TA2-fragmenter
+  research: {
+  parent: TA2-fragmenter
+  objectives: [
+    {
+      type: SectorComplete
+     preset: 14-golden-plateau
+    }
+  ]
+}
 requirements: [
   i07-advanced-mass/1600
   i02-tinium/1810
