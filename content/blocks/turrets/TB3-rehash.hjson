@@ -107,7 +107,15 @@ ammoTypes: {
 }
 category: turret
 researchCostMultiplier: 0.5
-research: TB0-radiation
+  research: {
+  parent: TB0-radiation
+  objectives: [
+    {
+      "type": "OnSector"
+     "preset": s10-thermal-port
+    }
+  ]
+}
 requirements: [
   i07-advanced-mass/700
   i02-tinium/2000
