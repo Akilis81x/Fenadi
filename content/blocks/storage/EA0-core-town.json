@@ -10,7 +10,7 @@
   "incinerateNonBuildable": true,
   "requiresCoreZone": true,
   "squareSprite": true,
-  "itemCapacity": 2300,
+  "itemCapacity": 2600,
   "requirements": [
     {
       "item": "i01-basic-mass",
