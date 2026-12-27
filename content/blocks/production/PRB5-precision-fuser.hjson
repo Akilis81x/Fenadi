@@ -66,6 +66,14 @@
     }
   ],
   "category": "crafting",
-  "research": "PRB2-plasticizer",
+  "research": {
+  "parent": "PRB2-plasticizer"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s12-fiberdela-f81"
+    }
+  ]
+}
  "shownPlanets": ["Fenadi"]
 }
