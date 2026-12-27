@@ -40,17 +40,17 @@
 }
   "coolantMultiplier": 6,
   "ammoTypes": {
-    "i04-debris": {
+    "i02-tinium": {
       "type": "BasicBulletType",
-      "speed": 2,
+      "speed": 4,
       "pierce": true,
-      "pierceCap": 1,
+      "pierceCap": 2,
       "collidesTiles": false,
-      "damage": 15,
+      "damage": 35,
       "splashDamage": 15,
-      "splashDamageRadius": 8,
+      "splashDamageRadius": 18,
      "buildingDamageMultiplier": 0.1,
-     "rangeChange": -85,
+     "rangeChange": -5,
       "ammoMultiplier": 5,
       "lifetime": 80,
       "width": 6,
