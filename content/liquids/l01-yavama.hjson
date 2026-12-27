@@ -12,8 +12,10 @@
   "colorFrom": "769f4d",
   "colorTo": "769f4d",
   "blockReactive": false,
-  "maxSpread": 0.4,
-  "viscosity": 0.6,
+  "boilPoint": 1.2,
+  "maxSpread": 0,
+  "spreadDamage": 0,
+  "viscosity": 0.8,
   "flammability": 0.0,
   "research": {
     "parent": "i03-elastic-fiber",
