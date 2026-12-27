@@ -15,7 +15,7 @@
   "objectives": [
     {
       "type": "OnSector"
-     "preset": "s05-corrupt-pit"
+     "preset": "s07-chemical-synthesis-plant"
     }
   ]
 }
