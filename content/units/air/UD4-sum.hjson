@@ -15,7 +15,15 @@
   "engineColor": "d23333",
   "targetFlags": ["drill"],
   "hitSize": 12,
-  "research": "UD0-advocate",
+  "research": {
+  "parent": "UD0-advocate"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s05-corrupt-pit"
+    }
+  ]
+}
   "weapons": [
     {
       "y": 0,
