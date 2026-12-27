@@ -2,7 +2,7 @@
   "name": "Yavama Drain",
   "difficulty": 5,
   "planet": "Fenadi",
-  "sector": 54,
+  "sector": 67,
   "allowLaunchLoadout": true,
   "addStartingItems": true,
   "noLighting": false,
