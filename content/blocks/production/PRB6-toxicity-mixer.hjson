@@ -60,7 +60,7 @@
   "envRequired": 1,
   "category": "crafting",
   "research": {
-  "parent": "PRB6-corrosive-concentrator"
+  "parent": "PRA6-corrosive-concentrator"
   "objectives": [
     {
       "type": "OnSector"
