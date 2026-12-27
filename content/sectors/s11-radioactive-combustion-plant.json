@@ -1,7 +1,7 @@
 "name": "Radiactive Combustion Plant",
 "difficulty": 4,
 "planet": "Fenadi",
-"sector": 7,
+"sector": 69,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s07-chemical-synthesis-plant",
