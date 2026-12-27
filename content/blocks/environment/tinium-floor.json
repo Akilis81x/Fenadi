@@ -4,6 +4,6 @@
   "wall": "tinium-wall",
   "albedo": 0.5,
     "attributes": {
-    "heat": 0.68
+    "heat": 0.28
 }
 }
