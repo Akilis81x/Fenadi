@@ -2,7 +2,7 @@
   "name": "Collapsed Retaining Wall",
   "difficulty": 2,
   "planet": "Fenadi",
-  "sector": 25,
+  "sector": 1,
   "allowLaunchLoadout": true,
   "addStartingItems": true,
   "noLighting": false,
