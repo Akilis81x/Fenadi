@@ -7,7 +7,15 @@
   "health": 3100,
   "armor": 30,
   "range": 90,
-  "research": "UE2-sturdy",
+  "research": {
+  "parent": "UE2-sturdy"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s09-geothermal-post"
+    }
+  ]
+}
   "squareShape": false,
   "treadPullOffset": 8,
  "treadRects": [
