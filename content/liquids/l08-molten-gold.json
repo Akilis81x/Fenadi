@@ -13,6 +13,7 @@
   "colorTo": "857d3d",
   "blockReactive": false,
   "maxSpread": 0.8,
+  "effect": "melting",
   "viscosity": 0.1,
   "flammability": 0.1,
   "research": {
