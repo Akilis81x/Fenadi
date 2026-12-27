@@ -10,7 +10,15 @@
   "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 5760,
   "armor": 9,
-  "research": "UE0-sentinel",
+  "research": {
+  "parent": "UE0-sentinel"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s08-basic-operations-center"
+    }
+  ]
+}
   "abilities": [
   {
     "type": "ArmorPlateAbility",
