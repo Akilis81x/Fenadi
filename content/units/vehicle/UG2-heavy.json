@@ -10,7 +10,7 @@
   "armor": 35,
   "crushDamage": 4.5,
     "research": {
-  "parent": "UF4-collapsor"
+  "parent": "UF2-collapsor"
   "objectives": [
     {
       "type": "SectorComplete"
