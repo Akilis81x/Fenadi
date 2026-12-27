@@ -14,7 +14,15 @@
   "engineColor": "d23333",
   "targetFlags": ["drill"],
   "hitSize": 16,
-  "research": "UD4-sum",
+  "research": {
+  "parent": "UD4-sum"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s07-chemical-synthesis-plant"
+    }
+  ]
+}
   "weapons": [
     {
       "y": 0,
