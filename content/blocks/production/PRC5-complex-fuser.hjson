@@ -24,7 +24,7 @@
       {
         "type": "DrawLiquidRegion",
         "suffix": "-liquid0",
-        "drawLiquid": "l03-baruga"
+        "drawLiquid": "l04-explosive-liquid"
       },
       {
         "type": "DrawLiquidRegion",
@@ -46,7 +46,7 @@
     "power": 70,
     "liquids": [
       "l02-soro/1",
-      "l03-baruga/0.6",
+      "l04-explosive-liquid/0.6",
       "l05-dense-liquid/0.2"
     ],
     "items": [
