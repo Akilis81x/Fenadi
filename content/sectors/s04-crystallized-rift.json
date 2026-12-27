@@ -1,7 +1,7 @@
 "name": "Crystallized Rift",
 "difficulty": 2,
 "planet": "Fenadi",
-"sector": 94,
+"sector": 37,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s03-tinium-cliff",
