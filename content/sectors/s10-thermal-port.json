@@ -1,7 +1,7 @@
 "name": "Thermal Port",
 "difficulty": 3,
 "planet": "Fenadi",
-"sector": 37,
+"sector": 97,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s09-geothermal-post",
