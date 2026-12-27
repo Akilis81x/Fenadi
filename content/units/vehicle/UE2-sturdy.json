@@ -2,7 +2,15 @@
   "type": "tank",
   "name": "Sturdy",
   "databaseTag": "fenadi-vehicle-unit",
-  "research": "UD2-lure",
+  "research": {
+  "parent": "UD2-lure"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s07-chemical-synthesis-plant"
+    }
+  ]
+}
   "hitSize": 17,
   "speed": 0.9,
   "treadPullOffset": 4,
