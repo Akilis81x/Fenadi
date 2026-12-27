@@ -1,7 +1,7 @@
 "name": "Chemical Synthesis Plant",
 "difficulty": 2,
 "planet": "Fenadi",
-"sector": 84,
+"sector": 41,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s05-corrupt-pit",
