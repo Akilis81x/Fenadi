@@ -74,6 +74,10 @@
   "research": {
   "parent": "PRA5-igneous-concentrator"
   "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s10-thermal-post"
+    }
   ]
 }
   "outputLiquid": {
