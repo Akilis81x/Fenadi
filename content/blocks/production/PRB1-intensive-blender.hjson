@@ -76,7 +76,7 @@
   "objectives": [
     {
       "type": "OnSector"
-     "preset": "s10-thermal-post"
+     "preset": "s10-thermal-port"
     }
   ]
 }
