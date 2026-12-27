@@ -21,7 +21,15 @@
   "legSplashDamage": 80,
   "legSplashRange": 30,
   "hovering": true,
-  "research": "UF3-hunter",
+  "research": {
+  "parent": "UF3-hunter"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s12-fiberdela-f81"
+    }
+  ]
+}
   "armor": 20,
   "shadowElevation": 0.6,
   "groundLayer": 85,
