@@ -11,7 +11,15 @@
   "lowAltitude": true,
   "faceTarget": true,
   "crashDamageMultiplier": 9,
-  "research": "UF4-tentra",
+  "research": {
+  "parent": "UF4-tentra"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s14-golden-plateau"
+    }
+  ]
+}
   "fallSpeed": 0.08,
   "health": 24700,
   "armor": 32,
