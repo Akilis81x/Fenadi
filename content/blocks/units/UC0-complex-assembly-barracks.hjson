@@ -7,6 +7,15 @@
   "dronesCreated": 4,
   "droneConstructTime": 90,
   "category": "units",
+  "research": {
+  "parent": "UB3-professional-assembly-barracks"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s15-advanced-control-center"
+    }
+  ]
+}
   "consumes": {
     "power": 20
     "liquid": l05-dense-liquid/0.4,
@@ -63,7 +72,6 @@
       "time": 29800
     }
   ],
-  "research": "UB3-professional-assembly-barracks",
   "requirements": [
     "i13-complex-mass/380",
     "i06-lizandri/1280",
