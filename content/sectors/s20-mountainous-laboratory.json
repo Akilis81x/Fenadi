@@ -1,0 +1,20 @@
+{
+  "name": "Mountainous Laboratory",
+  "difficulty": 10,
+  "planet": "Fenadi",
+  "sector": 95,
+  "allowLaunchLoadout": true,
+  "addStartingItems": true,
+  "noLighting": false,
+  "captureWave": 50,
+  "alwaysUnlocked": true,
+  "research": {
+  "parent": "s18-FND-space-outpost",
+  "objectives": [
+    {
+      "type": "SectorComplete",
+      "preset": "s18-FND-space-outpost"
+    }
+  ]
+}
+}
