@@ -8,7 +8,15 @@
   "rotateSpeed": 0.6,
   "flying": true,
   "lowAltitude": true,
-  "research": "UG4-penta",
+  "research": {
+  "parent": "UG4-penta"
+  "objectives": [
+    {
+      "type": "CompleteSector"
+     "preset": "s15-advanced-control-center"
+    }
+  ]
+}
   "health": 34700,
   "armor": 52,
   "engineOffset": 0.2,
