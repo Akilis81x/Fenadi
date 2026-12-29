@@ -2,7 +2,7 @@
   "name": "Mountainous Laboratory",
   "difficulty": 10,
   "planet": "Fenadi",
-  "sector": 95,
+  "sector": 11,
   "allowLaunchLoadout": true,
   "addStartingItems": true,
   "noLighting": false,
