@@ -9,11 +9,11 @@
   "captureWave": 50,
   "alwaysUnlocked": true,
   "research": {
-  "parent": "s18-FND-space-outpost",
+  "parent": "s15-advanced-control-center",
   "objectives": [
     {
       "type": "SectorComplete",
-      "preset": "s18-FND-space-outpost"
+      "preset": "s15-advanced-control-center"
     }
   ]
 }
