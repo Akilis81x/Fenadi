@@ -60,8 +60,8 @@
   "parent": "EA0-core-town"
   "objectives": [
     {
-      "type": "SectorComplete",
-     "preset": "s02-abandoned-storage-area"
+      "type": "OnSector",
+     "preset": "s03-tinium-cliff"
     }
   ]
 }
