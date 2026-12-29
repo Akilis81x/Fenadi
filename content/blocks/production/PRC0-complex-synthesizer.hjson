@@ -50,7 +50,7 @@
   "objectives": [
     {
       "type": "SectorOn"
-     "preset": "s15-advcanced-control-center"
+     "preset": "s15-advanced-control-center"
     }
   ]
 }
