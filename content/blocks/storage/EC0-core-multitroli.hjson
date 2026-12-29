@@ -15,7 +15,7 @@ health: 11200
 itemCapacity: 9200
 unitCapModifier: 46
 category: effect
-researchCostMultiplier: 0.05
+researchCostMultiplier: 2.5
 research: EB6-core-unitroli
 buildCostMultiplier: 1.15
 objectives: 
