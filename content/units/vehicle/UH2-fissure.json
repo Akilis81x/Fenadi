@@ -2,12 +2,20 @@
   "type": "tank",
   "name": "Fissure",
   "databaseTag": "fenadi-vehicle-unit",
-  "research": "UG2-heavy",
   "hitSize": 39,
   "speed": 0.5,
   "treadPullOffset": 8,
   "health": 28300,
   "armor": 60,
+  "research": {
+  "parent": "UG2-heavy"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s16-crystalline-fortress"
+    }
+  ]
+}
   "immunities": ["fenadis-cyber-strike", "fenadis-friction", "fenadis-agony"],
   "crushDamage": 5.5,
   "treadRects": [
