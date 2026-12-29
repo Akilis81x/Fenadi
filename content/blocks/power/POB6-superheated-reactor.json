@@ -7,7 +7,15 @@
   "hasItems": true,
   "shownPlanets": ["Fenadi"]
   "loopSound": "torch",
-  "research": "POB2-igneous-generator",
+  "research": {
+  "parent": "POB2-igneous-generator"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s15-advanced-control-center"
+    }
+  ]
+}
   "requirements": [
     "i07-advanced-mass/2500",
     "i02-tinium/2200",
