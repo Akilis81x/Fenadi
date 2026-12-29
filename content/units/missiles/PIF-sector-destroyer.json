@@ -26,16 +26,16 @@
         "lifetime": 220
     }
     {
-        "type": "ParticleEffect"
-        "particles": 30
-        "sizeFrom": 75
-        "sizeTo": 60
-        "lifetime": 230
-        "interp": "pow5In"
-        "sizeInterp": "pow5Out"
-        "length": 40
-        "colorFrom": "25262e"
-        "colorTo": "25262e"
+        "type": "ParticleEffect",
+        "particles": 30,
+        "sizeFrom": 75,
+        "sizeTo": 60,
+        "lifetime": 230,
+        "interp": "pow5In",
+        "sizeInterp": "pow5Out",
+        "length": 40,
+        "colorFrom": "25262e",
+        "colorTo": "25262e",
         "layer": 1
     }
     {
