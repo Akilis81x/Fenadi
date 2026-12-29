@@ -4,11 +4,11 @@
 "sector": 17,
 "alwaysUnlocked": true,
 "research": {
-  "parent": "s15-advanced-control-center",
+  "parent": "s06-collapsed-retaining-wall",
   "objectives": [
     {
       "type": "SectorComplete",
-      "preset": "s15-advanced-control-center"
+      "preset": "s06-collapsed-retaining-wall"
     }
   ]
 }
