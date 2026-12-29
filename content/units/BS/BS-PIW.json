@@ -16,6 +16,50 @@
   "omniMovement": true,
   "faceTarget": true,
   "rotateSpeed": 0.5,
+     "deathExplosionEffect": [
+    {
+        "type": "ExplosionEffect"
+        "waveLife": 30
+        "waveRad": 80
+        "waveColor": "25262e"
+        "waveStroke": 4
+        "sparks": 18
+        "sparkLen": 4
+        "sparkColor": "25262e"
+        "sparkStroke": 3.5
+        "sparkRad": 84
+        "smokes": 20
+        "lifetime": 220
+    }
+    {
+        "type": "ParticleEffect",
+        "particles": 30,
+        "sizeFrom": 75,
+        "sizeTo": 60,
+        "lifetime": 230,
+        "interp": "pow5In",
+        "sizeInterp": "pow5Out",
+        "length": 40,
+        "colorFrom": "25262e",
+        "colorTo": "25262e",
+        "layer": 1
+    }
+    {
+        "type": "ParticleEffect",
+        "region": "fenadi-dead-sign-pif",
+        "particles": 1,,
+        "sizeFrom": 155,
+        "sizeTo": 170,
+        "lifetime": 400,
+        "interp": "pow5In",
+        "sizeInterp": "pow5Out",
+        "length": 180,
+        "spin": 0,
+        "colorFrom": "a488eb",
+        "colorTo": "a488eb",
+        "layer": 1
+    }
+]
   "immunities": ["fenadis-ignition", "fenadis-agony", "fenadis-suffocation", "fenadis-cyber-strike", "fenadis-friction", "fenadis-agony", "slow", "sapped", "burning", "shocked"],
   "abilities": [
     {
