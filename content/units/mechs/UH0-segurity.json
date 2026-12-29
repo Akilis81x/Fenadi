@@ -11,6 +11,15 @@
   "health": 26760,
   "armor": 28,
   "legMoveSpace": 0.8,
+    "research": {
+  "parent": "UG0-protective"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s16-crystalline-fortress"
+    }
+  ]
+}
   "immunities": ["fenadis-corruption", "fenadis-cyber-strike", "fenadis-friction"],
   "abilities": [
   {
@@ -61,5 +70,4 @@
 }
 }
   ],
-  "research": "UG0-protective"
 }
