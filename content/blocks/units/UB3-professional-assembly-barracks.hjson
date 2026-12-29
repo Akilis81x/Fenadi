@@ -7,6 +7,15 @@
   "dronesCreated": 4,
   "droneConstructTime": 90,
   "category": "units",
+    "research": {
+  "parent": "UB0-advanced-assembly-barracks"
+  "objectives": [
+    {
+      "type": "CompleteSector"
+     "preset": "s12-fiberdela-f81"
+    }
+  ]
+}
   "consumes": {
     "power": 16
     "liquid": l05-dense-liquid/0.2,
@@ -65,7 +74,6 @@
       "time": 11800
     }
   ],
-  "research": "UB0-advanced-assembly-barracks",
   "requirements": [
     "i07-advanced-mass/880",
     "i06-lizandri/855",
