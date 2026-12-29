@@ -1,7 +1,7 @@
 "name": "FND Space Outpost",
 "difficulty": 9,
 "planet": "Fenadi",
-"sector": 11,
+"sector": 95,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s17-optical-transport-station",
