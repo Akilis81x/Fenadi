@@ -9,14 +9,13 @@ requirements: [
 ]
 size: 6
 squareSprite: false
-powerProduction: 3.75
 armor: 70
 unitType: alpha
 health: 33200
 itemCapacity: 21400
 unitCapModifier: 65
 category: effect
-researchCostMultiplier: 0.05
+researchCostMultiplier: 2.5
 research: EC0-core-multitroli
 buildCostMultiplier: 1.15
 objectives: 
