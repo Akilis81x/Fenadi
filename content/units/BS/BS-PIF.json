@@ -51,7 +51,7 @@
     {
         "type": "ParticleEffect",
         "region": "fenadi-dead-sign-pif",
-        "particles": 1,,
+        "particles": 1,
         "sizeFrom": 155,
         "sizeTo": 170,
         "lifetime": 400,
