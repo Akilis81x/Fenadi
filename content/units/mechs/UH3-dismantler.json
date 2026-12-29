@@ -21,10 +21,18 @@
   "legSplashDamage": 130,
   "legSplashRange": 50,
   "hovering": true,
-  "research": "UG3-muffler",
+  "research": {
+  "parent": "UG3-muffler"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s15-advanced-control-center"
+    }
+  ]
+}
   "armor": 32,
   "shadowElevation": 0.6,
-  "groundLayer": 35,
+  "groundLayer": 25,
   "weapons": [
 {
 "name": "UH3-dismantler-weapon1",
