@@ -4,11 +4,11 @@
 "sector": 46,
 "alwaysUnlocked": true,
 "research": {
-  "parent": "s15-advanced-control-center",
+  "parent": "s12-fiberdela-f81",
   "objectives": [
     {
       "type": "SectorComplete",
-      "preset": "s15-advanced-control-center"
+      "preset": "s12-fiberdela-f81"
     }
   ]
 }
