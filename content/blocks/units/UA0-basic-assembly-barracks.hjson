@@ -61,7 +61,7 @@
   "objectives": [
     {
       "type": "OnSector",
-     "preset": "s03-tinium-cliff"
+     "preset": "s02-abandoned-storage-area"
     }
   ]
 }
