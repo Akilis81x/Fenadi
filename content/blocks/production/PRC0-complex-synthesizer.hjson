@@ -1,5 +1,5 @@
 {
-  "researchCostMultiplier": 0.5,
+  "researchCostMultiplier": 2.5,
   "type": "GenericCrafter",
   "outputLiquids": [
     "l06-waste-liquid/0.5",
@@ -45,7 +45,15 @@
   ],
   "envRequired": 0,
   "category": "crafting",
-  "research": "PRB0-advanced-synthesizer",
+  "research": {
+  "parent": "PRB0-advanced-synthesizer"
+  "objectives": [
+    {
+      "type": "SectorOn"
+     "preset": "s15-advcanced-control-center"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
   "outputItems": [
     "i13-complex-mass/12",
