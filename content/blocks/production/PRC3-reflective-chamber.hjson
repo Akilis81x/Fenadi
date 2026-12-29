@@ -70,6 +70,15 @@
     }
   ],
   "category": "crafting",
-  "research": "PRB5-precision-fuser",
+  "researchCostMultiplier": 2.5,
+  "research": {
+  "parent": "PRB5-precision-fuser"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s16-crystalline-fortress"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
 }
