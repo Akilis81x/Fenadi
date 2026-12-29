@@ -1,0 +1,20 @@
+{
+  "name": "Volcanic Drain",
+  "difficulty": 10,
+  "planet": "Fenadi",
+  "sector": 56,
+  "allowLaunchLoadout": true,
+  "addStartingItems": true,
+  "noLighting": false,
+  "captureWave": 50,
+  "alwaysUnlocked": true,
+  "research": {
+  "parent": "s13-yavama-drain",
+  "objectives": [
+    {
+      "type": "SectorComplete",
+      "preset": "s13-yavama-drain"
+    }
+  ]
+}
+}
