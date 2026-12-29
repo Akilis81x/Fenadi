@@ -1,7 +1,7 @@
 "name": "Optical Transport Station",
 "difficulty": 9,
 "planet": "Fenadi",
-"sector": 17,
+"sector": 46,
 "alwaysUnlocked": true,
 "research": {
   "parent": "s15-advanced-control-center",
