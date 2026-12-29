@@ -1,0 +1,14 @@
+"name": "Advanced Control Center",
+"difficulty": 9,
+"planet": "Fenadi",
+"sector": 47,
+"alwaysUnlocked": true,
+"research": {
+  "parent": "s14-golden-plateau",
+  "objectives": [
+    {
+      "type": "SectorComplete",
+      "preset": "s14-golden-plateau"
+    }
+  ]
+}
