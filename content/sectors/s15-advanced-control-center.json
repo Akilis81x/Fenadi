@@ -4,11 +4,11 @@
 "sector": 45,
 "alwaysUnlocked": true,
 "research": {
-  "parent": "s14-golden-plateau",
+  "parent": "s08-basic-operations-center",
   "objectives": [
     {
       "type": "SectorComplete",
-      "preset": "s14-golden-plateau"
+      "preset": "s08-basic-operations-center"
     }
   ]
 }
