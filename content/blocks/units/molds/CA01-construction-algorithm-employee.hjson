@@ -8,5 +8,13 @@ requirements: [
   i02-tinium/25
   i03-elastic-fiber/50
 ]
-research: CA0-construction-algorithm-advocate
 researchCostMultiplier: 0.25
+research: {
+  parent: CA0-construction-algorithm-advocate
+  objectives: [
+    {
+      type: OnSector
+      preset: s02-abandoned-storage-area
+    }
+  ]
+}
