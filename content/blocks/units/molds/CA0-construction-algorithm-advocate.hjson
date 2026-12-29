@@ -8,5 +8,13 @@ requirements: [
   i02-tinium/50
   i03-elastic-fiber/25
 ]
-research: UA2-basic-printer
 researchCostMultiplier: 0.25
+research: {
+  parent: s03-tinium-cliff
+  objectives: [
+    {
+      type: OnSector
+      preset: s03-tinium-cliff
+    }
+  ]
+}
