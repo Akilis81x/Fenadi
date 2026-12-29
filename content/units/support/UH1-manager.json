@@ -22,11 +22,19 @@
   "engineSize": 1,
   "engineColor": "84f491",
   "engineColorInner": "62ae7f",
+    "research": {
+  "parent": "UG1-supervisor"
+  "objectives": [
+    {
+      "type": "OnSector"
+     "preset": "s15-advanced-control-center"
+    }
+  ]
+}
   "immunities": ["fenadis-corrosive", "fenadis-corruption", "fenadis-friction"],
   "controller": ["RepairAI", "DefenderAI"],
   "commands": ["move", "mine", "repair", "rebuild", "assist"],
   "mineItems": ["i01-basic-mass", "i02-tinium", "i05-crystalia", "i08-igneous-crystalia", "i09-lagavo"],
-  "research": "UG1-supervisor",
   "abilities": [
     {
       "type": "RepairFieldAbility", 
