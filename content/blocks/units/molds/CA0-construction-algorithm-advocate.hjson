@@ -10,7 +10,7 @@ requirements: [
 ]
 researchCostMultiplier: 0.25
 research: {
-  parent: s03-tinium-cliff
+  parent: UA0-basic-assembly-barracks
   objectives: [
     {
       type: OnSector
