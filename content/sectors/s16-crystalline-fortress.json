@@ -1,0 +1,15 @@
+"name": "Crystalline Fortress",
+"difficulty": 9,
+"planet": "Fenadi",
+"sector": 68,
+"alwaysUnlocked": true,
+"research": {
+  "parent": "s15-advanced-control-center",
+  "objectives": [
+    {
+      "type": "SectorComplete",
+      "preset": "s15-advanced-control-center"
+    }
+  ]
+}
+
