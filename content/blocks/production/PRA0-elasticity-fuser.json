@@ -41,7 +41,7 @@
   "parent": "EA0-core-town"
   "objectives": [
     {
-      "type": "OnSector"
+      "type": "SectorComplete"
      "preset": "s01-isolated-valley"
     }
   ]
