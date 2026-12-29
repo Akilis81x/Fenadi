@@ -14,6 +14,6 @@
   "healAmount": 1.5,
   "consumes": {
     "power": 4,
-    "liquid": "l01-yavama/0.2"
+    "liquid": "l01-yavama/0.4"
    }
  }
