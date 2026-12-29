@@ -9,5 +9,13 @@ requirements: [
   i03-elastic-fiber/70
   i05-crystalia/50
 ]
-research: CA0-construction-algorithm-advocate
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.50
+research: {
+  parent: CA0-construction-algorithm-advocate
+  objectives: [
+    {
+      type: OnSector
+      preset: s04-crystallized-rift
+    }
+  ]
+}
