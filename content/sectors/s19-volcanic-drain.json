@@ -2,7 +2,7 @@
   "name": "Volcanic Drain",
   "difficulty": 10,
   "planet": "Fenadi",
-  "sector": 56,
+  "sector": 43,
   "allowLaunchLoadout": true,
   "addStartingItems": true,
   "noLighting": false,
