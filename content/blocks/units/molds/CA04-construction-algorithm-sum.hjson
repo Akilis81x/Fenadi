@@ -9,5 +9,13 @@ requirements: [
   i03-elastic-fiber/60
   i06-lizandri/25
 ]
-research: CA0-construction-algorithm-advocate
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.75
+research: {
+  parent: CA0-construction-algorithm-advocate
+  objectives: [
+    {
+      type: OnSector
+      preset: s05-corrupt-pit
+    }
+  ]
+}
