@@ -33,7 +33,15 @@ filter: [
   WC4-supreme-barrier,
   WC5-large-supreme-barrier
 ]
-research: UB1-advanced-printer
+  research: {
+  parent: UB1-advanced-printer
+  objectives: [
+    {
+      type: OnSector
+     preset: s15-advanced-control-center
+    }
+  ]
+}
 squareSprite: false
-researchCostMultiplier: 0.3
+researchCostMultiplier: 2
 maxBlockSize: 5.5
