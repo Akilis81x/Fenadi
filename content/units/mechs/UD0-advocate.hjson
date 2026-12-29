@@ -11,7 +11,15 @@
   "immunities": ["fenadis-friction", "fenadis-corruption", "fenadis-cyber-strike"],
   "health": 520,
   "armor": 3,
-  "research": "UA0-basic-assembly-barracks",
+  "research": {
+  "parent": "UA0-basic-assembly-barracks",
+  objectives: [
+    {
+      "type": "SectorComplete",
+      "preset": "s03-tinium-cliff"
+    }
+  ]
+}
   "requiresUnlock": false,
 "abilities": [
   {
