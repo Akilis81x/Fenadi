@@ -49,7 +49,15 @@
   ],
   "envRequired": 0,
   "category": "crafting",
-  "research": "PRB5-precision-fuser",
+    "research": {
+  "parent": "PRB5-precision-fuser"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s16-crystalline-fortress"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
   "outputItems": [
     "i14-otucium/4",
