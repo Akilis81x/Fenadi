@@ -4,7 +4,8 @@
   "size": 5,
   "health": 8800,
   "armor": 35,
-  "thrusterLength": 2,
+  "thrusterLength": 4,
+  "researchCostMultiplier": 2.5
   "incinerateNonBuildable": true,
   "requiresCoreZone": false,
   "squareSprite": false,
