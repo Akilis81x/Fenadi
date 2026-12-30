@@ -10,5 +10,13 @@ i08-igneous-crystalia/400
 i09-lagavo/150
 i10-optical-fiber/400
 ]
-research: CA16-construction-algorithm-supervisor
-researchCostMultiplier: 0.25
+researchCostMultiplier: 2.50
+research: {
+  parent: CA16-construction-algorithm-supervisor
+  objectives: [
+    {
+      type: OnSector
+      preset: s15-advanced-control-center
+    }
+  ]
+}
