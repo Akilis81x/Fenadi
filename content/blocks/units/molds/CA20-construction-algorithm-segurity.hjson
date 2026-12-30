@@ -10,5 +10,13 @@ requirements: [
   i10-optical-fiber/250
   i14-otucium/40
 ]
-research: CA15-construction-algorithm-protective
-researchCostMultiplier: 0.25
+researchCostMultiplier: 3.25
+research: {
+  parent: CA15-construction-algorithm-protective
+  objectives: [
+    {
+      type: OnSector
+      preset: s16-crystalline-fortress
+    }
+  ]
+}
