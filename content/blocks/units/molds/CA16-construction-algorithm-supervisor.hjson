@@ -10,5 +10,13 @@ requirements: [
   i08-igneous-crystalia/130
   i10-optical-fiber/100
 ]
-research: CA11-construction-algorithm-collector
 researchCostMultiplier: 0.25
+research: {
+  parent: CA11-construction-algorithm-collector
+  objectives: [
+    {
+      type: OnSector
+      preset: s12-fiberdela-f81
+    }
+  ]
+}
