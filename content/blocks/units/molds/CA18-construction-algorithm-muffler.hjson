@@ -10,5 +10,13 @@ requirements: [
   i08-igneous-crystalia/300
   i09-lagavo/120
 ]
-research: CA13-construction-algorithm-hunter
 researchCostMultiplier: 0.25
+research: {
+  parent: CA13-construction-algorithm-hunter
+  objectives: [
+    {
+      type: OnSector
+      preset: s12-fiberdela-f81
+    }
+  ]
+}
