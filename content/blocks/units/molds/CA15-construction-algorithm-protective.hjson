@@ -10,5 +10,13 @@ requirements: [
   i08-igneous-crystalia/130
   i09-lagavo/80
 ]
-research: CA10-construction-algorithm-vigilant
-researchCostMultiplier: 0.25
+researchCostMultiplier: 1.25
+research: {
+  parent: CA10-construction-algorithm-vigilant
+  objectives: [
+    {
+      type: OnSector
+      preset: s12-fiberdela-f81
+    }
+  ]
+}
