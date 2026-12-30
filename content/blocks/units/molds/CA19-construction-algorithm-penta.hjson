@@ -15,7 +15,7 @@ research: {
   parent: CA14-construction-algorithm-tentra
   objectives: [
     {
-      type: OnSector
+      type: SectorComplete
       preset: s14-golden-plateau
     }
   ]
