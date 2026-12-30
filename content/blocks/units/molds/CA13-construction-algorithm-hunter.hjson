@@ -9,5 +9,13 @@ requirements: [
   i06-lizandri/75
   i08-igneous-crystalia/120
 ]
-research: CA08-construction-algorithm-looter
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.75
+research: {
+  parent: CA08-construction-algorithm-looter
+  objectives: [
+    {
+      type: OnSector
+      preset: s10-thermal-port
+    }
+  ]
+}
