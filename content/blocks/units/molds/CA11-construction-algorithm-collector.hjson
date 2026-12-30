@@ -9,5 +9,13 @@ requirements: [
   i05-crystalia/80
   i06-lizandri/70
 ]
-research: CA06-construction-algorithm-assistant
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.75
+research: {
+  parent: CA06-construction-algorithm-assistant
+  objectives: [
+    {
+      type: OnSector
+      preset: s08-basic-operations-center
+    }
+  ]
+}
