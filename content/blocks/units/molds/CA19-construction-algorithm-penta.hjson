@@ -10,5 +10,13 @@ requirements: [
   i06-lizandri/210
   i10-optical-fiber/70
 ]
-research: CA14-construction-algorithm-tentra
-researchCostMultiplier: 0.25
+researchCostMultiplier: 3.8
+research: {
+  parent: CA14-construction-algorithm-tentra
+  objectives: [
+    {
+      type: OnSector
+      preset: s14-golden-plateau
+    }
+  ]
+}
