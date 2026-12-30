@@ -41,10 +41,18 @@
     }
   ],
   "shownPlanets": ["Fenadi"]
+    "research": {
+  "parent": "PRA3-furnace-ferocity"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s08-basic-operations-center"
+    }
+  ]
+}
   "craftEffect": "pulverizeRed",
   "updateEffect": "pulverizeRed",
   "category": "crafting",
-  "research": "PRA3-furnace-ferocity",
   "outputItem": {
     "item": "i06-lizandri",
     "amount": 12
