@@ -8,5 +8,13 @@ requirements: [
   i02-tinium/60
   i03-elastic-fiber/190
 ]
-research: CA01-construction-algorithm-employee
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.50
+research: {
+  parent: CA01-construction-algorithm-employee
+  objectives: [
+    {
+      type: OnSector
+      preset: s06-collapsed-retaining-wall
+    }
+  ]
+}
