@@ -10,5 +10,13 @@ i08-igneous-crystalia/700
 i09-lagavo/300
 i10-optical-fiber/580
 ]
-research: CA19-construction-algorithm-penta
-researchCostMultiplier: 0.25
+researchCostMultiplier: 6.25
+research: {
+  parent: CA19-construction-algorithm-penta
+  objectives: [
+    {
+      type: SectorComplete
+      preset: s15-advanced-control-center
+    }
+  ]
+}
