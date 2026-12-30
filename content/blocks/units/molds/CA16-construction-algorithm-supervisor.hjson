@@ -10,7 +10,7 @@ requirements: [
   i08-igneous-crystalia/130
   i10-optical-fiber/100
 ]
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.75
 research: {
   parent: CA11-construction-algorithm-collector
   objectives: [
