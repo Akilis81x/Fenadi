@@ -10,5 +10,13 @@ i08-igneous-crystalia/700
 i09-lagavo/450
 i10-optical-fiber/480
 ]
-research: CA18-construction-algorithm-muffler
-researchCostMultiplier: 0.25
+researchCostMultiplier: 2.50
+research: {
+  parent: CA18-construction-algorithm-muffler
+  objectives: [
+    {
+      type: OnSector
+      preset: s15-advanced-control-center
+    }
+  ]
+}
