@@ -10,5 +10,13 @@ requirements: [
   i08-igneous-crystalia/280
   i09-lagavo/290
 ]
-research: CA12-construction-algorithm-collapsor
-researchCostMultiplier: 0.25
+researchCostMultiplier: 2.5
+research: {
+  parent: CA12-construction-algorithm-collapsor
+  objectives: [
+    {
+      type: SectorComplete
+      preset: s14-golden-plateau
+    }
+  ]
+}
