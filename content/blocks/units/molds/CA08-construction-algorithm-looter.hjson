@@ -9,5 +9,13 @@ requirements: [
   i03-elastic-fiber/200
   i05-crystalia/90
 ]
-research: CA03-construction-algorithm-climber
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.50
+research: {
+  parent: CA03-construction-algorithm-climber
+  objectives: [
+    {
+      type: OnSector
+      preset: s06-collapsed-retaining-wall
+    }
+  ]
+}
