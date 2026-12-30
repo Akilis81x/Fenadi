@@ -60,6 +60,10 @@
     {
       "item": "i05-crystalia",
       "amount": 360
+          },
+    {
+      "item": "i06-lizandri",
+      "amount": 260
     }
   ],
   "category": "crafting",
