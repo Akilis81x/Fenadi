@@ -7,6 +7,15 @@
   "dronesCreated": 4,
   "droneConstructTime": 50,
   "category": "units",
+  "research": {
+  "parent": "UA0-basic-assembly-barracks"
+  "objectives": [
+    {
+      "type": "OnSector"
+      "preset": "s07-chemical-synthesis-plant"
+    }
+  ]
+}
   "consumes": {
     "power": 8
     "liquid": l03-baruga/0.4,
@@ -58,7 +67,6 @@
       "time": 4200
     }
   ],
-  "research": "UA0-basic-assembly-barracks",
   "requirements": [
     "i01-basic-mass/980",
     "i02-tinium/700",
