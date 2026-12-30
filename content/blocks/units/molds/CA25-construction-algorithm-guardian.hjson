@@ -12,5 +12,13 @@ i12-gold/500
 i14-otucium/200
 i16-complex-fiber/80
 ]
-research: CA20-construction-algorithm-segurity
-researchCostMultiplier: 0.25
+researchCostMultiplier: 8.25
+research: {
+  parent: CA20-construction-algorithm-segurity
+  objectives: [
+    {
+      type: SectorComplete
+      preset: s20-mountainous-laboratory
+    }
+  ]
+}
