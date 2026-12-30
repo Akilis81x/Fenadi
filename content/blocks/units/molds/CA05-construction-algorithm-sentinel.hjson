@@ -8,5 +8,13 @@ requirements: [
   i02-tinium/150
   i03-elastic-fiber/80
 ]
-research: CA0-construction-algorithm-advocate
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.50
+research: {
+  parent: CA0-construction-algorithm-advocate
+  objectives: [
+    {
+      type: OnSector
+      preset: s07-chemical-synthesis-plant
+    }
+  ]
+}
