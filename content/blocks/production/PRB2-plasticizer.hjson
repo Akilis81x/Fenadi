@@ -70,6 +70,14 @@
     }
   ],
   "category": "crafting",
-  "research": "PRA0-elasticity-fuser",
+    "research": {
+  "parent": "PRA0-elasticity-fuser"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s08-basic-operations-center"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
 }
