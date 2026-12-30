@@ -9,5 +9,13 @@ requirements: [
   i06-lizandri/335
   i08-igneous-crystalia/120
 ]
-research: CA09-construction-algorithm-multi
 researchCostMultiplier: 0.25
+research: {
+  parent: CA09-construction-algorithm-multi
+  objectives: [
+    {
+      type: SectorComplete
+      preset: s10-thermal-port
+    }
+  ]
+}
