@@ -9,5 +9,13 @@ requirements: [
   i03-elastic-fiber/80
   i06-lizandri/80
 ]
-research: CA02-construction-algorithm-lure
-researchCostMultiplier: 0.25
+researchCostMultiplier: 0.75
+research: {
+  parent: CA02-construction-algorithm-lure
+  objectives: [
+    {
+      type: OnSector
+      preset: s07-chemical-synthesis-plant
+    }
+  ]
+}
