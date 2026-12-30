@@ -10,7 +10,7 @@ i09-lagavo/400
 i10-optical-fiber/210
 i14-otucium/70
 ]
-researchCostMultiplier: 3-75
+researchCostMultiplier: 3.75
 research: {
   parent: CA17-construction-algorithm-heavy
   objectives: [
