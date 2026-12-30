@@ -7,7 +7,6 @@
   "speed": 0.4,
   "targetAir": false,
   "hitSize": 32,
-  "researchCostMultiplier": 1,
   "health": 26760,
   "armor": 28,
   "legMoveSpace": 0.8,
