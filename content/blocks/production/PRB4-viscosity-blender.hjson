@@ -68,7 +68,15 @@
     }
   ],
   "category": "crafting",
-  "research": "PRA4-casting-chamber",
+  "research": {
+  "parent": "PRA4-casting-chamber"
+  "objectives": [
+    {
+      "type": "SectorComplete"
+     "preset": "s08-basic-operations-center"
+    }
+  ]
+}
   "shownPlanets": ["Fenadi"]
   "outputLiquid": {
     "liquid": "l01-yavama",
