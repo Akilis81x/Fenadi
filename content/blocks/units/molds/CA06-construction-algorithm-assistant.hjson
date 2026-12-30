@@ -14,7 +14,7 @@ research: {
   objectives: [
     {
       type: OnSector
-      preset: s06-collapsed-retaining-wall
+      preset: s07-chemical-synthesis-plant
     }
   ]
 }
