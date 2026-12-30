@@ -9,5 +9,13 @@ requirements: [
   i06-lizandri/300
   i08-igneous-crystalia/180
 ]
-research: CA07-construction-algorithm-sturdy
-researchCostMultiplier: 0.25
+researchCostMultiplier: 1.25
+research: {
+  parent: CA07-construction-algorithm-sturdy
+  objectives: [
+    {
+      type: OnSector
+      preset: s09-geothermal-post
+    }
+  ]
+}
