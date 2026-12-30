@@ -9,5 +9,13 @@ requirements: [
   i05-crystalia/60
   i06-lizandri/170
 ]
-research: CA05-construction-algorithm-sentinel
-researchCostMultiplier: 0.25
+researchCostMultiplier: 1
+research: {
+  parent: CA05-construction-algorithm-sentinel
+  objectives: [
+    {
+      type: OnSector
+      preset: s08-basic-operations-center
+    }
+  ]
+}
