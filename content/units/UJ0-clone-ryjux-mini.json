@@ -6,7 +6,7 @@
   "outlines": false,
   "hitSize": 20,
   "squareShape": false,
-  "segments": 3,
+  "segments": 2,
   "omniMovement": false,
   "rotateSpeed": 1.78,
   "drawBody": false,
