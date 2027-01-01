@@ -26,6 +26,7 @@
       "unit": "UI1-vice",
       "requirements": [
         "fenadi-CA26-construction-algorithm-vice/1",
+        "fenadi-WB0-advanced-wall/26",
         "fenadi-WB7-large-optical-wall/20",
         "fenadi-WC1-large-complex-wall/20",
         "fenadi-WC3-large-otucium-wall/8",
@@ -47,6 +48,7 @@
       "unit": "UI3-claw",
       "requirements": [
         "fenadi-CA28-construction-algorithm-claw/1",
+        "fenadi-WB0-advanced-wall/20",
         "fenadi-WB3-large-igneous-wall/15",
         "fenadi-WB7-large-optical-wall/6",
         "fenadi-WC1-large-complex-wall/15",
