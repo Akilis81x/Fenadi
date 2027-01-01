@@ -36,6 +36,7 @@
       "requirements": [
         "fenadi-CA21-construction-algorithm-manager/1",
         "fenadi-WA5-large-lizandri-wall/12",
+        "fenadi-WB0-advanced-wall/20",
         "fenadi-WB7-large-optical-wall/18",
         "fenadi-WC1-large-complex-wall/16",
       ],
@@ -56,6 +57,7 @@
       "requirements": [
         "fenadi-CA23-construction-algorithm-dismantler/1",
         "fenadi-WA5-large-lizandri-wall/14",
+        "fenadi-WB0-advanced-wall/16",
         "fenadi-WB3-large-igneous-wall/16",
         "fenadi-WC1-large-complex-wall/12",
       ],
