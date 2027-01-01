@@ -21,3 +21,4 @@ subtitle: "The basic mass is not edible"
 minGameVersion: "158.1"
 version: "0.2"
 hasScripts: true
+java: true,"main": "Fenadi.FenadiMod"
