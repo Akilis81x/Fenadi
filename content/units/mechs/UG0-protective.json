@@ -85,7 +85,7 @@
         "trailInterval": 3,
         "trailParam": 4,
         "speed": 0.7,
-        "damage": 634,
+        "damage": 234,
         "pierce": true,
         "pierceBuilding": true,
         "pierceCap": 5,
